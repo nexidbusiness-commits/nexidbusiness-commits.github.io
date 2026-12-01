@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
 <style>
 :root{--bg:#061426;--deep:#030c19;--panel:#0c223b;--panel2:#102c49;--blue:#318bf1;--bright:#80bdff;--gold:#d7b36c;--gold-light:#f5d99d;--white:#f5f9ff;--muted:#adbed3;--line:rgba(153,194,238,.17)}
 *{box-sizing:border-box}
@@ -25,12 +26,16 @@ img{display:block;max-width:100%}
 h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 [hidden]{display:none!important}
 .site{max-width:1100px;margin:auto;background:var(--bg);min-height:100vh}
+
+/* NAVEGACIÓN */
 .nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 24px;background:rgba(6,20,38,.96);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
 .nav-brand{display:flex;align-items:center;gap:10px}
 .nav-brand img{width:43px;height:43px;object-fit:cover;border-radius:50%}
 .nav-name{font-size:12px;font-weight:800;letter-spacing:1.4px}
 .nav-name small{display:block;color:var(--gold);font-size:8px;letter-spacing:3px;margin-top:3px}
 .nav-link{padding:11px 14px;border:1px solid var(--gold);border-radius:9px;color:var(--gold-light);font-size:10px;font-weight:800;white-space:nowrap}
+
+/* PORTADA */
 .hero{position:relative;overflow:hidden;text-align:center;padding:55px 24px 52px;background:radial-gradient(ellipse at 50% 15%,rgba(35,105,191,.25),transparent 65%),linear-gradient(180deg,#0a2039,#061426)}
 .hero::before{content:"";position:absolute;width:500px;height:1px;background:linear-gradient(90deg,transparent,#4c9fff,transparent);transform:rotate(-25deg);top:100px;right:-170px;opacity:.35;pointer-events:none}
 .main-logo{width:190px;height:auto;border-radius:50%;margin:0 auto 30px;filter:drop-shadow(0 0 28px rgba(215,179,108,.14))}
@@ -48,22 +53,42 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 .hero-tags{display:flex;justify-content:center;flex-wrap:wrap;gap:22px;margin-top:32px;color:#b9cce1;font-size:11px}
 .hero-tags span{display:flex;align-items:center;gap:7px}
 .hero-tags i{color:var(--gold);font-size:17px}
+
+/* SECCIONES */
 .section{padding:54px 26px;border-top:1px solid var(--line)}
 .section.alt{background:#091b30}
 .section-heading{text-align:center;max-width:650px;margin:0 auto 30px}
 .section h2{font-size:clamp(26px,5vw,38px);line-height:1.25;letter-spacing:-1px;margin:12px 0}
 .section p{font-size:13px;color:var(--muted);line-height:1.8}
 .section-heading p{margin:10px 0 0}
+
+/* CÓMO FUNCIONA */
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
 .step{position:relative;padding:24px 14px;text-align:center;background:linear-gradient(145deg,#102a46,#091c32);border:1px solid var(--line);border-radius:16px}
 .step-icon{display:flex;align-items:center;justify-content:center;width:58px;height:58px;margin:0 auto 17px;border-radius:17px;background:rgba(49,139,241,.1);border:1px solid rgba(128,189,255,.17);color:var(--bright);font-size:25px}
 .step-number{color:var(--gold);font-size:10px;font-weight:800;letter-spacing:2px}
 .step h3{font-size:15px;margin:10px 0 7px}
 .step p{font-size:11px;margin:0;line-height:1.6}
-.packages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+
+/* PAQUETES COMERCIALES */
+.packages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
 .package{overflow:hidden;background:linear-gradient(160deg,#102a46,#091b30);border:1px solid var(--line);border-radius:20px}
 .package.professional{border-color:rgba(215,179,108,.55)}
-.package-image{width:100%;aspect-ratio:3/2;object-fit:contain;background:#061426}
+
+/* IMÁGENES CORREGIDAS */
+.package-image{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:none;
+  min-height:0;
+  aspect-ratio:auto;
+  object-fit:contain;
+  margin:0;
+  padding:0;
+  background:#061426;
+}
+
 .package-content{padding:25px}
 .package-label{font-size:10px;font-weight:800;letter-spacing:2px;color:var(--bright)}
 .professional .package-label{color:var(--gold)}
@@ -78,6 +103,8 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 .included li{display:flex;align-items:flex-start;gap:10px;font-size:12px;color:#c9daed;line-height:1.7;margin-bottom:9px}
 .included i{color:var(--gold);margin-top:4px}
 .package-note{font-size:10px!important;margin-bottom:0}
+
+/* SERVICIOS DESPLEGABLES */
 .accordion{border:1px solid var(--line);background:var(--panel);border-radius:15px;overflow:hidden;margin-bottom:12px}
 .accordion>summary{list-style:none;display:flex;align-items:center;gap:12px;cursor:pointer;padding:19px;font-size:13px;font-weight:700}
 .accordion>summary::-webkit-details-marker{display:none}
@@ -89,6 +116,8 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 .addon strong{font-size:13px;line-height:1.6}
 .addon p{font-size:11px;margin:4px 0 0}
 .addon-price{font-size:12px;font-weight:800;color:var(--gold-light);text-align:right;white-space:nowrap}
+
+/* COTIZADOR */
 .configurator{max-width:780px;margin:auto;padding:28px;background:linear-gradient(145deg,#102a46,#0a1d34);border:1px solid var(--line);border-radius:22px}
 .form-section{padding:24px 0;border-bottom:1px solid var(--line)}
 .form-section:first-child{padding-top:0}
@@ -138,6 +167,8 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 .service-block{margin-bottom:23px}
 .service-block:last-child{margin-bottom:0}
 .service-single{margin:15px 0 20px}
+
+/* RESUMEN */
 .summary{padding:22px;margin:25px 0 20px;background:#071a30;border:1px solid rgba(215,179,108,.35);border-radius:15px}
 .summary h3{font-size:16px;margin:0 0 17px}
 .summary-row{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:8px 0;color:#bcd0e6;font-size:12px}
@@ -147,11 +178,15 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 .summary-total strong{display:block;font-family:'Manrope',Arial,sans-serif;font-size:38px;letter-spacing:-1.5px;color:var(--gold-light);margin:5px 0}
 .summary-total small{font-size:13px;letter-spacing:0}
 .summary-note{font-size:10px!important;margin:10px 0 0}
+
+/* FUNDADOR */
 .founder{display:grid;grid-template-columns:160px 1fr;align-items:center;gap:25px;max-width:690px;margin:auto;padding:24px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#102b48,#091c32)}
 .founder img{width:160px;height:205px;object-fit:cover;object-position:center 25%;border-radius:14px;border:1px solid rgba(215,179,108,.5)}
 .founder h3{font-size:25px;letter-spacing:-.6px;margin:8px 0}
 .founder p{font-size:12px;margin:8px 0 17px}
 .founder-link{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--gold-light);font-weight:800}
+
+/* PAGOS */
 .payment-wrapper{max-width:690px;margin:auto}
 .payment-card{padding:5px 0 0}
 .payment-line{padding:15px 0;border-bottom:1px solid var(--line)}
@@ -160,6 +195,8 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 .clabe-value{font-family:'Manrope',Arial,sans-serif;font-size:clamp(17px,4vw,24px);letter-spacing:.5px;user-select:all;-webkit-user-select:all}
 .payment-actions{display:grid;gap:10px;margin-top:20px}
 .payment-feedback{font-size:11px;color:var(--bright);margin-top:12px;min-height:15px}
+
+/* PREGUNTAS FRECUENTES */
 .faq{max-width:750px;margin:auto}
 .faq details{border-bottom:1px solid var(--line);padding:18px 0}
 .faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;font-weight:700;cursor:pointer}
@@ -167,14 +204,19 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 .faq summary::after{content:"+";color:var(--gold);font-size:19px;font-weight:400}
 .faq details[open] summary::after{content:"−"}
 .faq p{margin:13px 0 0;font-size:12px}
+
+/* CONTACTO Y FIRMA */
 .contact{text-align:center;background:radial-gradient(ellipse at 50% 100%,rgba(40,124,224,.16),transparent 70%)}
 .contact h2{margin-bottom:23px}
 .nexid-brand{padding:53px 25px 31px;background:#030e1d;text-align:center}
 .nexid-brand .powered{display:block;width:285px;max-width:100%;height:auto;margin:0 auto}
 .footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin-top:23px;font-size:11px;color:#b8d1ed}
 .footer-note{margin-top:20px;color:#829ab7;font-size:10px}
+
 @keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 .hero-content{animation:appear .65s ease-out both}
+
+/* ADAPTACIÓN A CELULARES */
 @media(max-width:650px){
 .nav{padding:11px 16px}
 .nav-name{font-size:10px}
@@ -186,6 +228,7 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 .packages{grid-template-columns:1fr;gap:23px}
 .package-content{padding:22px}
 .package-description{min-height:0}
+.package-image{width:100%;height:auto;min-height:0;max-height:none;aspect-ratio:auto}
 .steps{gap:7px}
 .step{padding:18px 7px;border-radius:12px}
 .step-icon{width:45px;height:45px;font-size:20px;margin-bottom:12px}
@@ -209,12 +252,17 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 .founder img{margin:auto}
 .addon{flex-wrap:wrap}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto},::before,*::after{animation:none!important;transition:none!important}}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+,::before,*::after{animation:none!important;transition:none!important}
+}
 </style>
 </head>
+
 <body>
 <main class="site">
 
+<!-- NAVEGACIÓN -->
 <nav class="nav">
 <a class="nav-brand" href="#inicio">
 <img src="logo-nexid.jpeg" alt="NexID Business" width="43" height="43">
@@ -223,6 +271,7 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 <a class="nav-link" href="#crear">CREA TU NEXID</a>
 </nav>
 
+<!-- PORTADA -->
 <header class="hero" id="inicio">
 <div class="hero-content">
 <img class="main-logo" src="logo-nexid.jpeg" alt="Logotipo oficial NexID Business" fetchpriority="high">
@@ -241,6 +290,7 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 </div>
 </header>
 
+<!-- CÓMO FUNCIONA -->
 <section class="section" id="como-funciona">
 <div class="section-heading">
 <div class="eyebrow">Simple. Rápido. Inteligente.</div>
@@ -268,16 +318,19 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 </div>
 </section>
 
+<!-- PAQUETES COMERCIALES -->
 <section class="section alt" id="precios">
 <div class="section-heading">
 <div class="eyebrow">Elige tu experiencia</div>
 <h2>Dos formas de conectar.</h2>
 <p>La misma tecnología. Una identidad que te representa.</p>
 </div>
+
 <div class="packages">
 
+<!-- ESSENTIAL -->
 <article class="package essential">
-<img class="package-image" src="nexid-essential.webp" alt="Presentación comercial NexID Essential, tarjeta física y perfil digital" width="1536" height="1024" loading="lazy" decoding="async">
+<img class="package-image" src="nexid-essential.webp" alt="Presentación comercial NexID Essential, tarjeta física y perfil digital" loading="lazy" decoding="async">
 <div class="package-content">
 <div class="package-label">NEXID</div>
 <h3>Essential</h3>
@@ -301,8 +354,9 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 </div>
 </article>
 
+<!-- PROFESSIONAL -->
 <article class="package professional">
-<img class="package-image" src="nexid-professional.webp" alt="Ejemplo de NexID Professional personalizado para Urban Lash Studio" width="1536" height="1024" loading="lazy" decoding="async">
+<img class="package-image" src="nexid-professional.webp" alt="Ejemplo de NexID Professional personalizado para Urban Lash Studio" loading="lazy" decoding="async">
 <div class="package-content">
 <div class="package-label">NEXID</div>
 <h3>Professional</h3>
@@ -330,11 +384,13 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 <p style="text-align:center;font-size:10px;margin:20px 0 0">Imágenes ilustrativas de presentación comercial. Los códigos QR funcionales se entregan con cada tarjeta.</p>
 </section>
 
+<!-- SERVICIOS ADICIONALES -->
 <section class="section" id="servicios">
 <div class="section-heading">
 <div class="eyebrow">Potencia tu negocio</div>
 <h2>Más soluciones digitales.</h2>
 </div>
+
 <details class="accordion">
 <summary><i class="fa-solid fa-sliders"></i> Personalización y funciones adicionales</summary>
 <div class="accordion-content">
@@ -379,6 +435,7 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 </details>
 </section>
 
+<!-- COTIZADOR -->
 <section class="section alt" id="crear">
 <div class="section-heading">
 <div class="eyebrow">Diseñado para ti</div>
@@ -387,6 +444,8 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 </div>
 
 <form class="configurator" id="nexForm">
+
+<!-- PASO 1 -->
 <div class="form-section">
 <div class="form-heading"><span>01</span><h3>Selecciona tu paquete</h3></div>
 <div class="plan-options">
@@ -403,12 +462,14 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 </div>
 </div>
 
+<!-- PASO 2 -->
 <div class="form-section">
 <div class="form-heading"><span>02</span><h3>Personaliza tu perfil digital</h3></div>
 <div class="selection-header">
 <strong>Selecciona tus botones</strong>
 <span class="counter" id="buttonCounter">1 seleccionado</span>
 </div>
+
 <div class="options" id="buttonOptions">
 <label class="option"><input type="checkbox" name="boton" value="WhatsApp" checked><i class="fa-brands fa-whatsapp"></i> WhatsApp</label>
 <label class="option"><input type="checkbox" name="boton" value="Llamadas"><i class="fa-solid fa-phone"></i> Llamadas</label>
@@ -421,20 +482,25 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 <label class="option"><input type="checkbox" name="boton" value="Página web"><i class="fa-solid fa-globe"></i> Página web</label>
 <label class="option"><input type="checkbox" name="boton" value="Reseñas de Google"><i class="fa-regular fa-star"></i> Reseñas de Google</label>
 </div>
+
 <div class="progress" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
 <div class="button-status" id="buttonStatus" aria-live="polite">1 de 5 botones incluidos.</div>
+
 <div id="dynamicBox">
 <div class="field-label" style="margin-top:23px">Datos de tus botones</div>
 <p class="help">Si todavía no tienes algún enlace, puedes dejarlo pendiente.</p>
 <div class="dynamic-fields" id="dynamicFields"></div>
 </div>
+
 <div class="dynamic-fields" id="customFields"></div>
 <button type="button" class="add-custom" id="addCustom"><i class="fa-solid fa-plus"></i> Agregar botón personalizado</button>
 <p class="help" style="margin-bottom:0">Por ejemplo: catálogo, menú digital, reservaciones o portafolio.</p>
 </div>
 
+<!-- PASO 3 -->
 <div class="form-section">
 <div class="form-heading"><span>03</span><h3>Servicios adicionales</h3></div>
+
 <div class="service-block">
 <div class="service-title">Creación y configuración de redes sociales</div>
 <p class="help">$280 MXN por plataforma. Selecciona únicamente las cuentas que necesitas que configuremos.</p>
@@ -445,6 +511,7 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 <label class="option"><input type="checkbox" name="socialService" value="LinkedIn"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</label>
 </div>
 </div>
+
 <div class="service-single">
 <label class="option">
 <input type="checkbox" id="googleService">
@@ -452,6 +519,7 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 <div>Perfil de Empresa en Google<div style="font-size:11px;color:var(--gold-light);margin-top:5px">$280 MXN</div></div>
 </label>
 </div>
+
 <div class="service-block">
 <div class="field">
 <label for="formulario">Formularios inteligentes</label>
@@ -469,6 +537,7 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 </div>
 </div>
 
+<!-- PASO 4 -->
 <div class="form-section">
 <div class="form-heading"><span>04</span><h3>Tus datos</h3></div>
 <div class="field-grid">
@@ -495,6 +564,7 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 </div>
 </div>
 
+<!-- RESUMEN -->
 <div class="summary" aria-live="polite">
 <h3>Resumen de tu inversión</h3>
 <div class="summary-row"><span id="summaryPlan">NexID Essential</span><strong id="summaryBase">$750</strong></div>
@@ -510,11 +580,13 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 <p class="summary-note" id="formQuoteNote" hidden>El subtotal no incluye el formulario. Su precio se confirmará por WhatsApp.</p>
 <p class="summary-note">Renovación anual de $680 MXN no incluida.</p>
 </div>
+
 <button class="btn primary full" type="submit"><i class="fa-brands fa-whatsapp"></i> Enviar solicitud por WhatsApp</button>
 <p class="help" style="text-align:center;margin-bottom:0">Se abrirá WhatsApp con tu selección, datos y cotización. Confirma el envío.</p>
 </form>
 </section>
 
+<!-- FUNDADOR -->
 <section class="section" id="fundador">
 <div class="section-heading">
 <div class="eyebrow">Nuestra historia</div>
@@ -532,12 +604,14 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 </div>
 </section>
 
+<!-- MÉTODOS DE PAGO -->
 <section class="section alt" id="pagos">
 <div class="section-heading">
 <div class="eyebrow">Contratación</div>
 <h2>Realiza tu pago.</h2>
 <p>Una vez confirmado tu pedido, realiza tu transferencia.</p>
 </div>
+
 <div class="payment-wrapper">
 <details class="accordion">
 <summary><i class="fa-solid fa-building-columns"></i> Ver datos de transferencia</summary>
@@ -567,11 +641,13 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 </div>
 </section>
 
+<!-- PREGUNTAS FRECUENTES -->
 <section class="section" id="preguntas">
 <div class="section-heading">
 <div class="eyebrow">Resolvemos tus dudas</div>
 <h2>Preguntas frecuentes.</h2>
 </div>
+
 <div class="faq">
 <details>
 <summary>¿Necesito descargar una aplicación?</summary>
@@ -616,15 +692,17 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 </div>
 </section>
 
+<!-- CONTACTO FINAL -->
 <section class="section contact">
 <div class="eyebrow">El futuro de tus conexiones</div>
 <h2>Tu próxima conexión<br><span class="gradient-text">comienza aquí.</span></h2>
 <div class="buttons">
-<a class="btn primary" href="https://wa.me/524446669557?text=Hola%2C%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20NexID%20Business." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Hablemos</a>
+<a class="btn primary" href="https://wa.me/524446669557?text=Hola%2C%20quiero%20conocer%20m%C3%A1s%20sobre%20NexID%20Business." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Hablemos</a>
 <a class="btn outline" href="https://www.instagram.com/nexid_business/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Instagram</a>
 </div>
 </section>
 
+<!-- FIRMA OFICIAL -->
 <footer class="nexid-brand">
 <img class="powered" src="powered-by-nexid.jpeg" alt="Powered by NexID" loading="lazy" decoding="async">
 <div class="footer-links">
@@ -634,10 +712,13 @@ h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
 </div>
 <div class="footer-note">NexID Business · Identidad digital y networking</div>
 </footer>
+
 </main>
 
 <script>
 "use strict";
+
+/* CONFIGURACIÓN COMERCIAL */
 const CONFIG={
 whatsapp:"524446669557",
 clabe:"722969010625850785",
@@ -652,6 +733,7 @@ professional:{nombre:"NexID Professional",precio:950}
 }
 };
 
+/* INFORMACIÓN DE BOTONES */
 const BUTTON_INFO={
 "WhatsApp":{label:"Número de WhatsApp",placeholder:"4441234567",type:"tel"},
 "Llamadas":{label:"Número telefónico",placeholder:"4441234567",type:"tel"},
@@ -678,22 +760,10 @@ const buttonValues=Object.create(null);
 let customButtons=[];
 let nextCustomId=1;
 
-function money(value){
-return "$"+Number(value).toLocaleString("es-MX");
-}
-
-function getPlanKey(){
-const selected=planInputs.find(input=>input.checked);
-return selected?selected.value:"essential";
-}
-
-function selectedButtons(){
-return buttonChecks.filter(input=>input.checked).map(input=>input.value);
-}
-
-function selectedSocials(){
-return socialChecks.filter(input=>input.checked).map(input=>input.value);
-}
+function money(value){return "$"+Number(value).toLocaleString("es-MX")}
+function getPlanKey(){return planInputs.find(input=>input.checked)?.value||"essential"}
+function selectedButtons(){return buttonChecks.filter(input=>input.checked).map(input=>input.value)}
+function selectedSocials(){return socialChecks.filter(input=>input.checked).map(input=>input.value)}
 
 function createInput(id,type,placeholder,value,maxLength){
 const input=document.createElement("input");
@@ -713,18 +783,20 @@ label.htmlFor=id;
 return label;
 }
 
+/* SELECCIÓN DE PAQUETES */
 document.querySelectorAll(".select-plan").forEach(link=>{
 link.addEventListener("click",()=>{
-const key=link.dataset.plan;
-planInputs.forEach(input=>{input.checked=input.value===key;});
+planInputs.forEach(input=>{input.checked=input.value===link.dataset.plan});
 calculate();
 });
 });
 
+/* CAMPOS AUTOMÁTICOS */
 function renderButtonFields(){
 const selected=selectedButtons();
 dynamicFields.replaceChildren();
 $("dynamicBox").hidden=selected.length===0;
+
 selected.forEach((name,index)=>{
 const info=BUTTON_INFO[name];
 const id="button-data-"+index;
@@ -732,7 +804,7 @@ const box=document.createElement("div");
 box.className="dynamic-item";
 const label=createLabel(info.label,id);
 const input=createInput(id,info.type,info.placeholder,buttonValues[name]||"",500);
-input.addEventListener("input",()=>{buttonValues[name]=input.value;});
+input.addEventListener("input",()=>{buttonValues[name]=input.value});
 const help=document.createElement("small");
 help.textContent="Puedes dejar este dato pendiente.";
 box.append(label,input,help);
@@ -741,8 +813,10 @@ dynamicFields.appendChild(box);
 calculate();
 }
 
+/* BOTONES PERSONALIZADOS */
 function renderCustomFields(){
 customFields.replaceChildren();
+
 customButtons.forEach((item,index)=>{
 const box=document.createElement("div");
 box.className="dynamic-item";
@@ -750,30 +824,37 @@ const header=document.createElement("div");
 header.className="custom-header";
 const title=document.createElement("strong");
 title.textContent="Botón personalizado "+(index+1);
+
 const remove=document.createElement("button");
 remove.type="button";
 remove.className="remove-button";
 remove.setAttribute("aria-label","Eliminar botón personalizado "+(index+1));
-const trashIcon=document.createElement("i");
-trashIcon.className="fa-regular fa-trash-can";
-remove.appendChild(trashIcon);
+remove.innerHTML='<i class="fa-regular fa-trash-can"></i>';
+
 remove.addEventListener("click",()=>{
 customButtons=customButtons.filter(button=>button.id!==item.id);
 renderCustomFields();
 });
+
 header.append(title,remove);
+
 const row=document.createElement("div");
 row.className="custom-row";
+
 const nameInput=createInput("custom-name-"+item.id,"text","Nombre del botón",item.name,70);
-nameInput.setAttribute("aria-label","Nombre del botón personalizado "+(index+1));
 const urlInput=createInput("custom-url-"+item.id,"url","https://...",item.url,500);
+
+nameInput.setAttribute("aria-label","Nombre del botón personalizado "+(index+1));
 urlInput.setAttribute("aria-label","Enlace del botón personalizado "+(index+1));
-nameInput.addEventListener("input",()=>{item.name=nameInput.value;});
-urlInput.addEventListener("input",()=>{item.url=urlInput.value;});
+
+nameInput.addEventListener("input",()=>{item.name=nameInput.value});
+urlInput.addEventListener("input",()=>{item.url=urlInput.value});
+
 row.append(nameInput,urlInput);
 box.append(header,row);
 customFields.appendChild(box);
 });
+
 calculate();
 }
 
@@ -785,11 +866,13 @@ const input=$("custom-name-"+id);
 if(input)input.focus();
 });
 
+/* CALCULADORA PRINCIPAL */
 function calculate(){
 const planKey=getPlanKey();
 const plan=CONFIG.planes[planKey];
 const selected=selectedButtons();
 const socials=selectedSocials();
+
 const totalButtons=selected.length+customButtons.length;
 const included=Math.min(totalButtons,CONFIG.botonesIncluidos);
 const extraButtons=Math.max(0,totalButtons-CONFIG.botonesIncluidos);
@@ -800,8 +883,11 @@ const formRequested=formSelect.value!=="none";
 const total=plan.precio+extraCost+socialCost+googleCost;
 
 $("buttonCounter").textContent=totalButtons+(totalButtons===1?" seleccionado":" seleccionados");
+
 $("buttonStatus").textContent=included+" de 5 botones incluidos · "+extraButtons+(extraButtons===1?" adicional":" adicionales")+(extraButtons>0?" ("+money(extraCost)+" MXN)":"");
+
 $("buttonStatus").classList.toggle("extra",extraButtons>0);
+
 document.querySelectorAll(".progress span").forEach((bar,index)=>{
 bar.classList.toggle("active",index<included);
 });
@@ -819,15 +905,17 @@ $("formDetailsBox").hidden=!formRequested;
 $("totalLabel").textContent=formRequested?"Subtotal estimado":"Total estimado";
 $("total").textContent=money(total);
 
-return {planKey,plan,selected,socials,totalButtons,included,extraButtons,extraCost,socialCost,googleCost,formRequested,total};
+return{planKey,plan,selected,socials,totalButtons,included,extraButtons,extraCost,socialCost,googleCost,formRequested,total};
 }
 
+/* EVENTOS */
 planInputs.forEach(input=>input.addEventListener("change",calculate));
 buttonChecks.forEach(input=>input.addEventListener("change",renderButtonFields));
 socialChecks.forEach(input=>input.addEventListener("change",calculate));
 googleService.addEventListener("change",calculate);
 formSelect.addEventListener("change",calculate);
 
+/* VALIDACIÓN */
 function validPhone(value){
 const digits=value.replace(/\D/g,"");
 return digits.length>=10&&digits.length<=15;
@@ -837,7 +925,7 @@ function validUrl(value){
 try{
 const url=new URL(value);
 return ["https:","http:"].includes(url.protocol);
-}catch(error){return false;}
+}catch(error){return false}
 }
 
 function validateData(data){
@@ -865,12 +953,9 @@ alert("Revisa el número de "+name+".");
 return false;
 }
 
-if(name==="Correo electrónico"){
-const emailPattern=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-if(!emailPattern.test(value)){
+if(name==="Correo electrónico"&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)){
 alert("Revisa el correo electrónico.");
 return false;
-}
 }
 
 if(BUTTON_INFO[name].type==="url"&&!validUrl(value)){
@@ -886,12 +971,15 @@ alert("Revisa el enlace personalizado "+(i+1)+".");
 return false;
 }
 }
+
 return true;
 }
 
+/* ENVÍO POR WHATSAPP */
 nexForm.addEventListener("submit",function(event){
 event.preventDefault();
 if(!this.reportValidity())return;
+
 const data=calculate();
 if(!validateData(data))return;
 
@@ -918,9 +1006,7 @@ data.plan.nombre,
 "BOTONES DIGITALES"
 ];
 
-if(data.totalButtons===0){
-lines.push("Botones pendientes de definir.");
-}
+if(data.totalButtons===0)lines.push("Botones pendientes de definir.");
 
 data.selected.forEach(name=>{
 const value=(buttonValues[name]||"").trim();
@@ -964,23 +1050,19 @@ lines.push(
 (data.formRequested?"SUBTOTAL ESTIMADO: ":"*TOTAL ESTIMADO: ")+money(data.total)+" MXN"
 );
 
-if(data.formRequested){
-lines.push("Formulario pendiente de cotización.");
-}
+if(data.formRequested)lines.push("Formulario pendiente de cotización.");
 
 lines.push("","Renovación anual: "+money(CONFIG.renovacionAnual)+" MXN (no incluida en este total).");
 
-if(comentarios){
-lines.push("","COMENTARIOS ADICIONALES",comentarios);
-}
+if(comentarios)lines.push("","COMENTARIOS ADICIONALES",comentarios);
 
 lines.push("","Me gustaría conocer los siguientes pasos para contratar.");
 
 const message=lines.join("\n");
-const url="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent(message);
-window.location.href=url;
+window.location.href="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent(message);
 });
 
+/* COPIAR CLABE */
 async function copyText(value){
 if(navigator.clipboard&&window.isSecureContext){
 try{
@@ -999,8 +1081,8 @@ input.style.opacity="0";
 document.body.appendChild(input);
 input.select();
 input.setSelectionRange(0,input.value.length);
-let copied=false;
 
+let copied=false;
 try{
 copied=document.execCommand("copy");
 }catch(error){
@@ -1021,6 +1103,7 @@ $("copyStatus").textContent="No se pudo copiar automáticamente. Mantén presion
 }
 });
 
+/* INICIALIZACIÓN */
 renderButtonFields();
 renderCustomFields();
 calculate();
