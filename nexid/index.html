@@ -4,2276 +4,1026 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#061426">
-
-<title>NexID Business | Conecta tu negocio</title>
-
-<meta name="description" content="NexID Business: tarjetas inteligentes NFC y QR, perfiles digitales personalizados y soluciones de presencia digital.">
-
+<title>NexID Business | Tu identidad. Un solo toque.</title>
+<meta name="description" content="Tarjetas inteligentes NFC y QR, perfiles digitales personalizados y soluciones digitales para profesionistas y negocios.">
+<link rel="icon" href="logo-nexid.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-
-:root {
-  --bg:#061426;
-  --bg2:#091d35;
-  --panel:#102a48;
-  --blue:#287ce0;
-  --bright:#5aabff;
-  --white:#f5f9ff;
-  --muted:#b7c8dd;
-  --line:rgba(155,197,244,.19);
-}
-
-* {
-  box-sizing:border-box;
-}
-
-html {
-  scroll-behavior:smooth;
-}
-
-body {
-  margin:0;
-  background:#020915;
-  color:var(--white);
-  font-family:'DM Sans',Arial,sans-serif;
-}
-
-a {
-  text-decoration:none;
-  color:inherit;
-}
-
-button,input,select,textarea {
-  font:inherit;
-}
-
-button {
-  cursor:pointer;
-}
-
-.site {
-  max-width:760px;
-  margin:auto;
-  background:var(--bg);
-  min-height:100vh;
-  overflow:hidden;
-}
-
-.nav {
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  padding:18px 22px;
-  border-bottom:1px solid var(--line);
-}
-
-.nav-name {
-  font-size:13px;
-  font-weight:800;
-  letter-spacing:1.3px;
-}
-
-.nav-link {
-  font-size:11px;
-  font-weight:700;
-  padding:11px 14px;
-  border:1px solid #4c91dc;
-  border-radius:10px;
-  color:#cce5ff;
-}
-
-.hero {
-  padding:48px 24px 54px;
-  text-align:center;
-  background:
-    radial-gradient(
-      ellipse at 50% 15%,
-      rgba(37,112,204,.36),
-      transparent 65%
-    ),
-    linear-gradient(180deg,#0b2441,#061426);
-}
-
-.main-logo {
-  display:block;
-  width:min(245px,72vw);
-  height:auto;
-  margin:0 auto 28px;
-  border-radius:50%;
-  filter:drop-shadow(
-    0 16px 35px rgba(0,0,0,.35)
-  );
-}
-
-.eyebrow {
-  color:#a9d0ff;
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:2px;
-  text-transform:uppercase;
-}
-
-h1,h2,h3 {
-  font-family:'Manrope',Arial,sans-serif;
-}
-
-h1 {
-  font-size:clamp(32px,7vw,49px);
-  line-height:1.16;
-  letter-spacing:-1.6px;
-  margin:17px 0;
-}
-
-.gradient-text {
-  color:#81bdff;
-}
-
-.hero-description {
-  color:#c0d2e7;
-  font-size:14px;
-  line-height:1.9;
-  max-width:550px;
-  margin:0 auto 27px;
-}
-
-.buttons {
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:center;
-  gap:11px;
-}
-
-.btn {
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  min-height:49px;
-  padding:13px 18px;
-  border-radius:12px;
-  border:1px solid #467fb8;
-  background:#143454;
-  color:white;
-  font-size:12px;
-  font-weight:800;
-  text-align:center;
-  transition:.2s;
-}
-
-.btn.primary {
-  background:linear-gradient(
-    135deg,#1766ca,#318bf1
-  );
-  border-color:#5aabff;
-}
-
-.btn.full {
-  width:100%;
-}
-
-.btn:hover {
-  filter:brightness(1.12);
-}
-
-.section {
-  padding:44px 25px;
-  border-top:1px solid rgba(150,195,245,.09);
-}
-
-.section.alt {
-  background:var(--bg2);
-}
-
-.section h2 {
-  font-size:clamp(23px,5vw,31px);
-  line-height:1.35;
-  letter-spacing:-.7px;
-  margin:12px 0 18px;
-}
-
-.section p {
-  font-size:13px;
-  line-height:1.9;
-  color:var(--muted);
-}
-
-.section-intro {
-  max-width:570px;
-  margin-bottom:25px;
-}
-
-.grid {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:13px;
-}
-
-.card {
-  padding:20px;
-  background:linear-gradient(
-    145deg,#123253,#0c223b
-  );
-  border:1px solid var(--line);
-  border-radius:17px;
-}
-
-.card h3 {
-  font-size:15px;
-  margin:0 0 10px;
-}
-
-.card p {
-  margin:0;
-  font-size:12px;
-}
-
-.card-icon {
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  width:38px;
-  height:38px;
-  background:#1b4975;
-  border-radius:11px;
-  font-size:18px;
-  margin-bottom:16px;
-}
-
-.steps {
-  display:grid;
-  gap:13px;
-}
-
-.step {
-  display:flex;
-  gap:15px;
-  align-items:flex-start;
-  padding:18px;
-  background:#102a48;
-  border:1px solid var(--line);
-  border-radius:15px;
-}
-
-.step-number {
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  flex-shrink:0;
-  width:35px;
-  height:35px;
-  border-radius:10px;
-  background:#1d65b6;
-  font-size:12px;
-  font-weight:800;
-}
-
-.step h3 {
-  font-size:14px;
-  margin:0 0 5px;
-}
-
-.step p {
-  margin:0;
-  font-size:12px;
-}
-
-.founder {
-  display:flex;
-  gap:20px;
-  align-items:center;
-  background:#102a48;
-  border:1px solid var(--line);
-  padding:18px;
-  border-radius:18px;
-}
-
-.founder img {
-  width:112px;
-  height:145px;
-  object-fit:cover;
-  object-position:center 25%;
-  border-radius:13px;
-  border:1px solid #589ce7;
-}
-
-.founder h3 {
-  font-size:19px;
-  margin:7px 0;
-}
-
-.founder p {
-  margin:6px 0;
-  font-size:12px;
-}
-
-.founder a {
-  display:inline-block;
-  margin-top:10px;
-  color:#a9d2ff;
-  font-size:12px;
-  font-weight:800;
-}
-
-.price-card {
-  padding:25px;
-  border-radius:20px;
-  background:linear-gradient(
-    145deg,#143b66,#0a2340
-  );
-  border:1px solid #478cd7;
-}
-
-.price {
-  font-family:'Manrope',Arial,sans-serif;
-  font-size:48px;
-  font-weight:800;
-  letter-spacing:-2px;
-  margin:10px 0;
-}
-
-.price small {
-  font-size:15px;
-  letter-spacing:0;
-  color:#b7d1ee;
-}
-
-.included {
-  padding-left:19px;
-  color:#d2e2f4;
-  font-size:13px;
-  line-height:2;
-}
-
-.price-note {
-  color:#a6c7e8;
-  font-size:11px;
-}
-
-.addon {
-  display:flex;
-  justify-content:space-between;
-  gap:15px;
-  padding:16px 0;
-  border-bottom:1px solid var(--line);
-}
-
-.addon strong {
-  font-size:13px;
-}
-
-.addon span {
-  color:#a9d0ff;
-  font-size:13px;
-  font-weight:800;
-  white-space:nowrap;
-}
-
-.addon p {
-  margin:5px 0 0;
-  font-size:11px;
-}
-
-.configurator {
-  background:#0d2744;
-  border:1px solid #376a9f;
-  border-radius:19px;
-  padding:23px;
-}
-
-.field {
-  margin-bottom:17px;
-}
-
-.field>label {
-  display:block;
-  font-size:12px;
-  font-weight:700;
-  margin-bottom:8px;
-}
-
-.field input:not([type=checkbox]),
-.field select,
-.field textarea {
-  display:block;
-  width:100%;
-  padding:13px;
-  border-radius:10px;
-  border:1px solid #42678d;
-  background:#071a30;
-  color:white;
-  font-size:13px;
-}
-
-.field textarea {
-  min-height:80px;
-  resize:vertical;
-}
-
-.field input::placeholder,
-.field textarea::placeholder {
-  color:#829ab5;
-}
-
-.options {
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:9px;
-  margin:12px 0 20px;
-}
-
-.option {
-  display:flex;
-  gap:9px;
-  align-items:center;
-  padding:12px;
-  background:#102f50;
-  border:1px solid var(--line);
-  border-radius:10px;
-  font-size:12px;
-  cursor:pointer;
-}
-
-.option input {
-  accent-color:#4b9fff;
-  width:17px;
-  height:17px;
-  flex-shrink:0;
-}
-
-.dynamic-fields {
-  display:grid;
-  gap:12px;
-  margin:12px 0 22px;
-}
-
-.dynamic-item {
-  padding:15px;
-  border:1px solid #365d87;
-  border-radius:12px;
-  background:#102f50;
-}
-
-.dynamic-item label {
-  display:block;
-  font-size:12px;
-  font-weight:700;
-  margin-bottom:9px;
-  color:#d8eaff;
-}
-
-.dynamic-item input {
-  width:100%;
-  padding:12px;
-  border:1px solid #42678d;
-  border-radius:9px;
-  background:#071a30;
-  color:white;
-  font-size:13px;
-}
-
-.dynamic-item small {
-  display:block;
-  color:#9dbbdc;
-  margin-top:8px;
-  font-size:10px;
-  line-height:1.6;
-}
-
-.custom-row {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:9px;
-}
-
-.summary {
-  padding:20px;
-  border:1px solid #477daf;
-  border-radius:13px;
-  background:#102f50;
-  margin:22px 0;
-}
-
-.summary-row {
-  display:flex;
-  justify-content:space-between;
-  gap:12px;
-  font-size:12px;
-  padding:7px 0;
-  color:#c3d7ed;
-}
-
-.summary-total {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:10px;
-  border-top:1px solid #426b95;
-  margin-top:12px;
-  padding-top:15px;
-  font-weight:800;
-}
-
-.summary-total strong {
-  font-size:25px;
-  color:white;
-}
-
-/* SECCIÓN DE PAGOS */
-
-.payment-card {
-  background:linear-gradient(
-    145deg,#123253,#0b213a
-  );
-  border:1px solid #478cd7;
-  border-radius:20px;
-  padding:24px;
-}
-
-.payment-line {
-  padding:15px 0;
-  border-bottom:1px solid var(--line);
-}
-
-.payment-label {
-  display:block;
-  color:#a9c7e8;
-  font-size:11px;
-  margin-bottom:7px;
-}
-
-.payment-value {
-  color:white;
-  font-size:16px;
-  font-weight:800;
-  overflow-wrap:anywhere;
-}
-
-.clabe-value {
-  font-family:'Manrope',Arial,sans-serif;
-  font-size:clamp(15px,4vw,22px);
-  letter-spacing:.3px;
-  user-select:all;
-  -webkit-user-select:all;
-}
-
-.payment-actions {
-  display:grid;
-  gap:11px;
-  margin-top:22px;
-}
-
-.payment-feedback {
-  color:#a9d9ff;
-  font-size:12px;
-  min-height:18px;
-  margin-top:12px;
-}
-
-.faq details {
-  padding:17px 0;
-  border-bottom:1px solid var(--line);
-}
-
-.faq summary {
-  cursor:pointer;
-  font-size:13px;
-  font-weight:700;
-}
-
-.faq p {
-  font-size:12px;
-  margin:12px 0 0;
-}
-
-.nexid-brand {
-  padding:53px 25px 31px;
-  background:#030e1d;
-  text-align:center;
-}
-
-.nexid-brand .powered {
-  display:block;
-  width:285px;
-  max-width:100%;
-  height:auto;
-  margin:0 auto;
-}
-
-.footer-links {
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:center;
-  gap:16px;
-  margin-top:23px;
-  font-size:11px;
-  color:#b8d1ed;
-}
-
-.footer-note {
-  margin-top:20px;
-  color:#829ab7;
-  font-size:10px;
-}
-
-[hidden] {
-  display:none!important;
-}
-
-@media(max-width:480px) {
-  .grid {
-    grid-template-columns:1fr;
-  }
-
-  .section {
-    padding:38px 20px;
-  }
-
-  .hero {
-    padding:39px 20px 45px;
-  }
-
-  .founder {
-    align-items:flex-start;
-  }
-
-  .founder img {
-    width:95px;
-    height:125px;
-  }
-
-  .configurator {
-    padding:18px;
-  }
-}
-
-@media(max-width:350px) {
-  .options,
-  .custom-row {
-    grid-template-columns:1fr;
-  }
-
-  .founder {
-    flex-direction:column;
-  }
-}
-
-@media(prefers-reduced-motion:reduce) {
-  html {
-    scroll-behavior:auto;
-  }
-
-  .btn {
-    transition:none;
-  }
-}
+:root{--bg:#061426;--deep:#030c19;--panel:#0c223b;--panel2:#102c49;--blue:#318bf1;--bright:#80bdff;--gold:#d7b36c;--gold-light:#f5d99d;--white:#f5f9ff;--muted:#adbed3;--line:rgba(153,194,238,.17)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;background:var(--deep);color:var(--white);font-family:'DM Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+button,a,input,select,textarea,summary{-webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--bright);outline-offset:4px}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{font-family:'Manrope',Arial,sans-serif}
+[hidden]{display:none!important}
+.site{max-width:1100px;margin:auto;background:var(--bg);min-height:100vh}
+.nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 24px;background:rgba(6,20,38,.96);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav-brand{display:flex;align-items:center;gap:10px}
+.nav-brand img{width:43px;height:43px;object-fit:cover;border-radius:50%}
+.nav-name{font-size:12px;font-weight:800;letter-spacing:1.4px}
+.nav-name small{display:block;color:var(--gold);font-size:8px;letter-spacing:3px;margin-top:3px}
+.nav-link{padding:11px 14px;border:1px solid var(--gold);border-radius:9px;color:var(--gold-light);font-size:10px;font-weight:800;white-space:nowrap}
+.hero{position:relative;overflow:hidden;text-align:center;padding:55px 24px 52px;background:radial-gradient(ellipse at 50% 15%,rgba(35,105,191,.25),transparent 65%),linear-gradient(180deg,#0a2039,#061426)}
+.hero::before{content:"";position:absolute;width:500px;height:1px;background:linear-gradient(90deg,transparent,#4c9fff,transparent);transform:rotate(-25deg);top:100px;right:-170px;opacity:.35;pointer-events:none}
+.main-logo{width:190px;height:auto;border-radius:50%;margin:0 auto 30px;filter:drop-shadow(0 0 28px rgba(215,179,108,.14))}
+.eyebrow{color:var(--gold);font-size:10px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase}
+.hero h1{font-size:clamp(38px,8vw,68px);line-height:1.12;letter-spacing:-2px;margin:18px 0}
+.gradient-text{background:linear-gradient(110deg,#f5d99d,#d7b36c,#fff0c8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-description{max-width:470px;margin:0 auto 27px;font-size:15px;line-height:1.8;color:var(--muted)}
+.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:11px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:14px 20px;border-radius:11px;border:1px solid var(--line);background:#102b49;color:var(--white);font-size:12px;font-weight:800;text-align:center;transition:transform .2s,filter .2s}
+.btn:hover{filter:brightness(1.12);transform:translateY(-2px)}
+.btn.primary{color:#081423;background:linear-gradient(135deg,#f3d69a,#c99d50);border-color:#e4c385}
+.btn.blue{background:linear-gradient(135deg,#1766ca,#318bf1);border-color:#4b9fff}
+.btn.outline{background:transparent;border-color:#496c91}
+.btn.full{width:100%}
+.hero-tags{display:flex;justify-content:center;flex-wrap:wrap;gap:22px;margin-top:32px;color:#b9cce1;font-size:11px}
+.hero-tags span{display:flex;align-items:center;gap:7px}
+.hero-tags i{color:var(--gold);font-size:17px}
+.section{padding:54px 26px;border-top:1px solid var(--line)}
+.section.alt{background:#091b30}
+.section-heading{text-align:center;max-width:650px;margin:0 auto 30px}
+.section h2{font-size:clamp(26px,5vw,38px);line-height:1.25;letter-spacing:-1px;margin:12px 0}
+.section p{font-size:13px;color:var(--muted);line-height:1.8}
+.section-heading p{margin:10px 0 0}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.step{position:relative;padding:24px 14px;text-align:center;background:linear-gradient(145deg,#102a46,#091c32);border:1px solid var(--line);border-radius:16px}
+.step-icon{display:flex;align-items:center;justify-content:center;width:58px;height:58px;margin:0 auto 17px;border-radius:17px;background:rgba(49,139,241,.1);border:1px solid rgba(128,189,255,.17);color:var(--bright);font-size:25px}
+.step-number{color:var(--gold);font-size:10px;font-weight:800;letter-spacing:2px}
+.step h3{font-size:15px;margin:10px 0 7px}
+.step p{font-size:11px;margin:0;line-height:1.6}
+.packages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.package{overflow:hidden;background:linear-gradient(160deg,#102a46,#091b30);border:1px solid var(--line);border-radius:20px}
+.package.professional{border-color:rgba(215,179,108,.55)}
+.package-image{width:100%;aspect-ratio:3/2;object-fit:contain;background:#061426}
+.package-content{padding:25px}
+.package-label{font-size:10px;font-weight:800;letter-spacing:2px;color:var(--bright)}
+.professional .package-label{color:var(--gold)}
+.package h3{font-size:25px;letter-spacing:-.8px;margin:9px 0}
+.package-description{margin:0;min-height:46px}
+.price{font-family:'Manrope',Arial,sans-serif;font-size:47px;font-weight:800;letter-spacing:-2px;margin:15px 0 20px}
+.price small{font-size:13px;color:var(--muted);letter-spacing:0}
+.package-actions{display:grid;gap:10px}
+.package details{margin-top:18px;border-top:1px solid var(--line);padding-top:15px}
+.package summary{color:#c3d8ef;cursor:pointer;font-size:12px;font-weight:700}
+.included{list-style:none;padding:0;margin:16px 0}
+.included li{display:flex;align-items:flex-start;gap:10px;font-size:12px;color:#c9daed;line-height:1.7;margin-bottom:9px}
+.included i{color:var(--gold);margin-top:4px}
+.package-note{font-size:10px!important;margin-bottom:0}
+.accordion{border:1px solid var(--line);background:var(--panel);border-radius:15px;overflow:hidden;margin-bottom:12px}
+.accordion>summary{list-style:none;display:flex;align-items:center;gap:12px;cursor:pointer;padding:19px;font-size:13px;font-weight:700}
+.accordion>summary::-webkit-details-marker{display:none}
+.accordion>summary::after{content:"+";margin-left:auto;color:var(--gold);font-size:21px;font-weight:400}
+.accordion[open]>summary::after{content:"−"}
+.accordion>summary i{color:var(--bright);width:20px;text-align:center}
+.accordion-content{padding:0 20px 20px}
+.addon{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.addon strong{font-size:13px;line-height:1.6}
+.addon p{font-size:11px;margin:4px 0 0}
+.addon-price{font-size:12px;font-weight:800;color:var(--gold-light);text-align:right;white-space:nowrap}
+.configurator{max-width:780px;margin:auto;padding:28px;background:linear-gradient(145deg,#102a46,#0a1d34);border:1px solid var(--line);border-radius:22px}
+.form-section{padding:24px 0;border-bottom:1px solid var(--line)}
+.form-section:first-child{padding-top:0}
+.form-heading{display:flex;align-items:center;gap:11px;margin-bottom:18px}
+.form-heading span{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:32px;height:32px;border-radius:9px;background:#183b5f;color:var(--bright);font-size:11px;font-weight:800}
+.form-heading h3{font-size:15px;margin:0}
+.plan-options{display:grid;gap:11px}
+.plan-option{display:flex;align-items:center;gap:12px;padding:17px;border:1px solid var(--line);border-radius:13px;background:#091d34;cursor:pointer}
+.plan-option:has(input:checked){border-color:var(--gold);background:rgba(215,179,108,.055)}
+.plan-option input{accent-color:var(--gold);width:19px;height:19px;flex-shrink:0}
+.plan-option strong{display:block;font-size:13px}
+.plan-option small{display:block;font-size:11px;color:var(--muted);margin-top:6px;line-height:1.6}
+.plan-price{margin-left:auto;color:var(--gold-light);font-weight:800;font-size:16px;white-space:nowrap}
+.field{margin-bottom:17px}
+.field:last-child{margin-bottom:0}
+.field>label,.field-label{display:block;font-size:12px;font-weight:700;margin-bottom:9px}
+.field input:not([type=checkbox]):not([type=radio]),.field select,.field textarea,.dynamic-item input{display:block;width:100%;min-height:46px;padding:13px;background:#07182c;border:1px solid #345676;border-radius:10px;color:white;font-size:16px;outline:none}
+.field input:focus,.field select:focus,.field textarea:focus,.dynamic-item input:focus{border-color:var(--bright)}
+.field input::placeholder,.field textarea::placeholder,.dynamic-item input::placeholder{color:#7891ad;font-size:12px}
+.field textarea{min-height:95px;resize:vertical}
+.field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.field-grid .field{margin-bottom:0}
+.help{color:var(--muted);font-size:11px!important;line-height:1.7;margin:8px 0 14px}
+.selection-header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px}
+.selection-header strong{font-size:12px}
+.counter{font-size:11px;color:var(--bright);font-weight:700}
+.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.option{display:flex;align-items:center;gap:9px;padding:13px 11px;min-height:49px;background:#0b2038;border:1px solid var(--line);border-radius:10px;font-size:12px;cursor:pointer}
+.option:has(input:checked){background:#153656;border-color:#568fc7}
+.option input{accent-color:var(--blue);width:17px;height:17px;flex-shrink:0;margin:0}
+.option i{color:var(--bright);font-size:15px;width:17px;text-align:center}
+.progress{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin:19px 0 8px}
+.progress span{height:6px;border-radius:10px;background:#29425d;transition:background .2s}
+.progress span.active{background:linear-gradient(90deg,#287ce0,#80bdff)}
+.button-status{color:var(--muted);font-size:11px;line-height:1.7}
+.button-status.extra{color:var(--gold-light)}
+.dynamic-fields{display:grid;gap:11px;margin-top:18px}
+.dynamic-item{background:#0b2038;border:1px solid var(--line);border-radius:12px;padding:15px}
+.dynamic-item label{display:block;font-size:12px;font-weight:700;margin-bottom:9px;color:#d3e6fb}
+.dynamic-item small{display:block;margin-top:8px;font-size:10px;color:var(--muted)}
+.custom-header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px}
+.custom-header strong{font-size:12px}
+.remove-button{border:1px solid var(--line);background:transparent;color:#f3a3a3;border-radius:8px;width:32px;height:32px}
+.custom-row{display:grid;gap:10px}
+.add-custom{margin-top:15px;background:transparent;border:1px dashed #527ba4;color:#b9d9fa;width:100%;padding:15px;border-radius:10px;font-size:12px;font-weight:700}
+.service-title{font-size:13px;font-weight:700;margin-bottom:5px}
+.service-block{margin-bottom:23px}
+.service-block:last-child{margin-bottom:0}
+.service-single{margin:15px 0 20px}
+.summary{padding:22px;margin:25px 0 20px;background:#071a30;border:1px solid rgba(215,179,108,.35);border-radius:15px}
+.summary h3{font-size:16px;margin:0 0 17px}
+.summary-row{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:8px 0;color:#bcd0e6;font-size:12px}
+.summary-row strong{color:var(--white);white-space:nowrap;font-size:12px}
+.summary-total{border-top:1px solid var(--line);padding-top:18px;margin-top:15px}
+.summary-total span{font-size:12px;color:var(--muted)}
+.summary-total strong{display:block;font-family:'Manrope',Arial,sans-serif;font-size:38px;letter-spacing:-1.5px;color:var(--gold-light);margin:5px 0}
+.summary-total small{font-size:13px;letter-spacing:0}
+.summary-note{font-size:10px!important;margin:10px 0 0}
+.founder{display:grid;grid-template-columns:160px 1fr;align-items:center;gap:25px;max-width:690px;margin:auto;padding:24px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#102b48,#091c32)}
+.founder img{width:160px;height:205px;object-fit:cover;object-position:center 25%;border-radius:14px;border:1px solid rgba(215,179,108,.5)}
+.founder h3{font-size:25px;letter-spacing:-.6px;margin:8px 0}
+.founder p{font-size:12px;margin:8px 0 17px}
+.founder-link{display:inline-flex;align-items:center;gap:8px;font-size:12px;color:var(--gold-light);font-weight:800}
+.payment-wrapper{max-width:690px;margin:auto}
+.payment-card{padding:5px 0 0}
+.payment-line{padding:15px 0;border-bottom:1px solid var(--line)}
+.payment-label{display:block;font-size:11px;color:var(--muted);margin-bottom:7px}
+.payment-value{font-size:16px;font-weight:800;overflow-wrap:anywhere}
+.clabe-value{font-family:'Manrope',Arial,sans-serif;font-size:clamp(17px,4vw,24px);letter-spacing:.5px;user-select:all;-webkit-user-select:all}
+.payment-actions{display:grid;gap:10px;margin-top:20px}
+.payment-feedback{font-size:11px;color:var(--bright);margin-top:12px;min-height:15px}
+.faq{max-width:750px;margin:auto}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;font-weight:700;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold);font-size:19px;font-weight:400}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:13px 0 0;font-size:12px}
+.contact{text-align:center;background:radial-gradient(ellipse at 50% 100%,rgba(40,124,224,.16),transparent 70%)}
+.contact h2{margin-bottom:23px}
+.nexid-brand{padding:53px 25px 31px;background:#030e1d;text-align:center}
+.nexid-brand .powered{display:block;width:285px;max-width:100%;height:auto;margin:0 auto}
+.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin-top:23px;font-size:11px;color:#b8d1ed}
+.footer-note{margin-top:20px;color:#829ab7;font-size:10px}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.hero-content{animation:appear .65s ease-out both}
+@media(max-width:650px){
+.nav{padding:11px 16px}
+.nav-name{font-size:10px}
+.nav-brand img{width:37px;height:37px}
+.hero{padding:40px 20px 42px}
+.main-logo{width:160px;margin-bottom:25px}
+.hero-description{font-size:13px}
+.section{padding:42px 19px}
+.packages{grid-template-columns:1fr;gap:23px}
+.package-content{padding:22px}
+.package-description{min-height:0}
+.steps{gap:7px}
+.step{padding:18px 7px;border-radius:12px}
+.step-icon{width:45px;height:45px;font-size:20px;margin-bottom:12px}
+.step h3{font-size:12px}
+.step p{font-size:10px}
+.configurator{padding:18px}
+.field-grid{grid-template-columns:1fr}
+.founder{grid-template-columns:105px 1fr;gap:16px;padding:17px}
+.founder img{width:105px;height:145px}
+.founder h3{font-size:20px}
+.founder p{font-size:11px}
+.hero-tags{gap:15px}
+}
+@media(max-width:360px){
+.nav-name{letter-spacing:.5px}
+.nav-link{padding:10px;font-size:9px}
+.options{grid-template-columns:1fr}
+.plan-option{padding:12px;gap:8px}
+.plan-price{font-size:14px}
+.founder{grid-template-columns:1fr;text-align:center}
+.founder img{margin:auto}
+.addon{flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto},::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
-
 <body>
-
 <main class="site">
 
-<!-- NAVEGACIÓN -->
-
 <nav class="nav">
-  <div class="nav-name">NEXID BUSINESS</div>
-  <a class="nav-link" href="#crear">
-    CREA TU NEXID
-  </a>
+<a class="nav-brand" href="#inicio">
+<img src="logo-nexid.jpeg" alt="NexID Business" width="43" height="43">
+<div class="nav-name">NEXID<small>BUSINESS</small></div>
+</a>
+<a class="nav-link" href="#crear">CREA TU NEXID</a>
 </nav>
 
-<!-- PORTADA -->
-
 <header class="hero" id="inicio">
-
-  <img
-    class="main-logo"
-    src="logo-nexid.jpeg"
-    alt="Logotipo oficial NexID Business"
-  >
-
-  <div class="eyebrow">
-    Identidad digital · Tecnología · Networking
-  </div>
-
-  <h1>
-    Tu negocio merece<br>
-    <span class="gradient-text">
-      una conexión inteligente.
-    </span>
-  </h1>
-
-  <p class="hero-description">
-    En NexID Business transformamos la manera en que
-    empresas, emprendedores y profesionistas comparten
-    su información, conectan con clientes y fortalecen
-    su presencia digital.
-  </p>
-
-  <div class="buttons">
-    <a class="btn primary" href="#beneficios">
-      Descubre NexID
-    </a>
-
-    <a class="btn" href="#crear">
-      Crea tu NexID
-    </a>
-  </div>
-
+<div class="hero-content">
+<img class="main-logo" src="logo-nexid.jpeg" alt="Logotipo oficial NexID Business" fetchpriority="high">
+<div class="eyebrow">Evoluciona tu forma de conectar</div>
+<h1>Tu identidad.<br><span class="gradient-text">Un solo toque.</span></h1>
+<p class="hero-description">Tarjetas inteligentes y soluciones digitales para profesionistas y negocios.</p>
+<div class="buttons">
+<a class="btn primary" href="#precios">Descubre NexID <i class="fa-solid fa-arrow-down"></i></a>
+<a class="btn outline" href="https://wa.me/524446669557?text=Hola%2C%20quiero%20conocer%20m%C3%A1s%20sobre%20NexID%20Business." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Contáctanos</a>
+</div>
+<div class="hero-tags">
+<span><i class="fa-solid fa-wifi"></i> Tecnología NFC</span>
+<span><i class="fa-solid fa-qrcode"></i> Código QR</span>
+<span><i class="fa-solid fa-mobile-screen-button"></i> Perfil digital</span>
+</div>
+</div>
 </header>
 
-<!-- QUÉ ES NEXID -->
-
-<section class="section" id="que-es">
-
-  <div class="eyebrow">Conoce NexID</div>
-
-  <h2>
-    Mucho más que una tarjeta de presentación.
-  </h2>
-
-  <p class="section-intro">
-    NexID combina una tarjeta física con tecnología NFC,
-    un código QR y un perfil digital personalizado.
-    Tus clientes podrán acceder a tu información
-    profesional desde su teléfono.
-  </p>
-
-  <div class="steps">
-
-    <div class="step">
-      <div class="step-number">01</div>
-      <div>
-        <h3>Acerca o escanea</h3>
-        <p>
-          Comparte tu perfil acercando tu tarjeta NFC
-          a un teléfono compatible o utilizando el código QR.
-        </p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-number">02</div>
-      <div>
-        <h3>Presenta tu negocio</h3>
-        <p>
-          Muestra tus datos, redes sociales, enlaces
-          y herramientas de contacto en un solo lugar.
-        </p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-number">03</div>
-      <div>
-        <h3>Genera conexiones</h3>
-        <p>
-          Facilita que tus clientes te contacten,
-          conozcan tus servicios y guarden tu información.
-        </p>
-      </div>
-    </div>
-
-  </div>
+<section class="section" id="como-funciona">
+<div class="section-heading">
+<div class="eyebrow">Simple. Rápido. Inteligente.</div>
+<h2>Así funciona NexID.</h2>
+</div>
+<div class="steps">
+<article class="step">
+<div class="step-icon"><i class="fa-solid fa-wifi"></i></div>
+<div class="step-number">01</div>
+<h3>Acerca o escanea</h3>
+<p>Utiliza NFC o el código QR.</p>
+</article>
+<article class="step">
+<div class="step-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+<div class="step-number">02</div>
+<h3>Abre tu perfil</h3>
+<p>Tu identidad digital al instante.</p>
+</article>
+<article class="step">
+<div class="step-icon"><i class="fa-solid fa-share-nodes"></i></div>
+<div class="step-number">03</div>
+<h3>Conecta</h3>
+<p>Comparte toda tu información.</p>
+</article>
+</div>
 </section>
 
-<!-- BENEFICIOS -->
+<section class="section alt" id="precios">
+<div class="section-heading">
+<div class="eyebrow">Elige tu experiencia</div>
+<h2>Dos formas de conectar.</h2>
+<p>La misma tecnología. Una identidad que te representa.</p>
+</div>
+<div class="packages">
 
-<section class="section alt" id="beneficios">
+<article class="package essential">
+<img class="package-image" src="nexid-essential.webp" alt="Presentación comercial NexID Essential, tarjeta física y perfil digital" width="1536" height="1024" loading="lazy" decoding="async">
+<div class="package-content">
+<div class="package-label">NEXID</div>
+<h3>Essential</h3>
+<p class="package-description">Tu identidad digital con el diseño oficial de NexID.</p>
+<div class="price">$750 <small>MXN</small></div>
+<div class="package-actions">
+<a class="btn blue full" href="https://wa.me/524446669557?text=Hola%2C%20quiero%20contratar%20NexID%20Essential%20de%20%24750%20MXN." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Contratar Essential</a>
+<a class="btn outline full select-plan" href="#crear" data-plan="essential">Personalizar mi NexID <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+<details>
+<summary>Ver detalles</summary>
+<ul class="included">
+<li><i class="fa-solid fa-check"></i> Tarjeta física con logotipo NexID.</li>
+<li><i class="fa-solid fa-check"></i> Tecnología NFC.</li>
+<li><i class="fa-solid fa-check"></i> Código QR funcional.</li>
+<li><i class="fa-solid fa-check"></i> Perfil digital personalizado.</li>
+<li><i class="fa-solid fa-check"></i> Cinco botones digitales incluidos.</li>
+</ul>
+<p class="package-note">Renovación anual: $680 MXN. Servicios adicionales por separado.</p>
+</details>
+</div>
+</article>
 
-  <div class="eyebrow">Ventajas</div>
+<article class="package professional">
+<img class="package-image" src="nexid-professional.webp" alt="Ejemplo de NexID Professional personalizado para Urban Lash Studio" width="1536" height="1024" loading="lazy" decoding="async">
+<div class="package-content">
+<div class="package-label">NEXID</div>
+<h3>Professional</h3>
+<p class="package-description">Tu marca. Tu identidad. Tu propia tarjeta inteligente.</p>
+<div class="price">$950 <small>MXN</small></div>
+<div class="package-actions">
+<a class="btn primary full" href="https://wa.me/524446669557?text=Hola%2C%20quiero%20contratar%20NexID%20Professional%20de%20%24950%20MXN%20con%20el%20logotipo%20de%20mi%20negocio." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Contratar Professional</a>
+<a class="btn outline full select-plan" href="#crear" data-plan="professional">Personalizar mi NexID <i class="fa-solid fa-arrow-right"></i></a>
+<a class="btn outline full" href="https://nexidbusiness-commits.github.io/urbanlash/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-mobile-screen"></i> Ver ejemplo de perfil digital</a>
+</div>
+<details>
+<summary>Ver detalles</summary>
+<ul class="included">
+<li><i class="fa-solid fa-check"></i> Todo lo incluido en NexID Essential.</li>
+<li><i class="fa-solid fa-check"></i> Tarjeta física con tu propio logotipo.</li>
+<li><i class="fa-solid fa-check"></i> Adaptación a tu identidad corporativa.</li>
+<li><i class="fa-solid fa-check"></i> Cinco botones digitales incluidos.</li>
+</ul>
+<p class="package-note">Renovación anual: $680 MXN. Servicios adicionales por separado.</p>
+</details>
+</div>
+</article>
 
-  <h2>Una mejor forma de conectar.</h2>
-
-  <div class="grid">
-
-    <div class="card">
-      <div class="card-icon">📲</div>
-      <h3>Contacto inmediato</h3>
-      <p>
-        Comparte tu información mediante NFC o QR.
-      </p>
-    </div>
-
-    <div class="card">
-      <div class="card-icon">🌐</div>
-      <h3>Presencia digital</h3>
-      <p>
-        Reúne tus enlaces y medios de contacto
-        en un perfil profesional.
-      </p>
-    </div>
-
-    <div class="card">
-      <div class="card-icon">🔄</div>
-      <h3>Información actualizable</h3>
-      <p>
-        Tu perfil puede actualizarse manteniendo
-        el mismo enlace. Las modificaciones
-        se cotizan según su alcance.
-      </p>
-    </div>
-
-    <div class="card">
-      <div class="card-icon">🤝</div>
-      <h3>Más oportunidades</h3>
-      <p>
-        Facilita el seguimiento comercial
-        y fortalece tu presentación.
-      </p>
-    </div>
-
-  </div>
+</div>
+<p style="text-align:center;font-size:10px;margin:20px 0 0">Imágenes ilustrativas de presentación comercial. Los códigos QR funcionales se entregan con cada tarjeta.</p>
 </section>
 
-<!-- FUNCIONES -->
+<section class="section" id="servicios">
+<div class="section-heading">
+<div class="eyebrow">Potencia tu negocio</div>
+<h2>Más soluciones digitales.</h2>
+</div>
+<details class="accordion">
+<summary><i class="fa-solid fa-sliders"></i> Personalización y funciones adicionales</summary>
+<div class="accordion-content">
+<div class="addon">
+<div><strong>Logotipo propio</strong><p>Personalización de tarjeta física. Ya incluida en Professional.</p></div>
+<span class="addon-price">+$200 MXN</span>
+</div>
+<div class="addon">
+<div><strong>Botón digital adicional</strong><p>Después de los cinco incluidos.</p></div>
+<span class="addon-price">$50 MXN</span>
+</div>
+<div class="addon">
+<div><strong>Formularios inteligentes</strong><p>Contacto, citas y solicitudes adaptadas a tu negocio.</p></div>
+<span class="addon-price">A cotizar</span>
+</div>
+</div>
+</details>
 
-<section class="section">
+<details class="accordion">
+<summary><i class="fa-solid fa-globe"></i> Presencia digital</summary>
+<div class="accordion-content">
+<div class="addon">
+<div><strong>Creación de redes sociales</strong><p>Creación y configuración de cuentas profesionales.</p></div>
+<span class="addon-price">$280 MXN<br><small>Por plataforma</small></span>
+</div>
+<div class="addon">
+<div><strong>Perfil de Empresa en Google</strong><p>Creación y configuración. Sujeto a verificación de Google.</p></div>
+<span class="addon-price">$280 MXN</span>
+</div>
+</div>
+</details>
 
-  <div class="eyebrow">Personalización</div>
-
-  <h2>Tu perfil, tus conexiones.</h2>
-
-  <p class="section-intro">
-    Integra los accesos que realmente necesita tu negocio.
-    Tu NexID incluye hasta cinco botones de contacto
-    o enlaces.
-  </p>
-
-  <div class="grid">
-
-    <div class="card">
-      <h3>WhatsApp y llamadas</h3>
-      <p>Contacto directo con tus clientes.</p>
-    </div>
-
-    <div class="card">
-      <h3>Redes sociales</h3>
-      <p>Instagram, Facebook, TikTok o LinkedIn.</p>
-    </div>
-
-    <div class="card">
-      <h3>Ubicación</h3>
-      <p>Acceso a la ubicación de tu establecimiento.</p>
-    </div>
-
-    <div class="card">
-      <h3>Página web</h3>
-      <p>Enlace a tu sitio web o catálogo existente.</p>
-    </div>
-
-    <div class="card">
-      <h3>Correo electrónico</h3>
-      <p>Comunicación profesional con un toque.</p>
-    </div>
-
-    <div class="card">
-      <h3>Enlaces personalizados</h3>
-      <p>
-        Reservaciones, portafolios
-        y plataformas externas.
-      </p>
-    </div>
-
-  </div>
-
+<details class="accordion">
+<summary><i class="fa-solid fa-arrows-rotate"></i> Renovación y mantenimiento</summary>
+<div class="accordion-content">
+<div class="addon">
+<div><strong>Renovación anual</strong><p>Continuidad del perfil digital y las funciones contratadas.</p></div>
+<span class="addon-price">$680 MXN</span>
+</div>
+<p>No incluye cambios ilimitados, nuevas funciones ni reposición de la tarjeta física.</p>
+</div>
+</details>
 </section>
-
-<!-- FORMULARIOS ADICIONALES -->
-
-<section class="section alt">
-
-  <div class="eyebrow">Herramientas adicionales</div>
-
-  <h2>Convierte conexiones en oportunidades.</h2>
-
-  <p>
-    Podemos integrar formularios que faciliten
-    las solicitudes de tus clientes.
-  </p>
-
-  <div class="steps">
-
-    <div class="step">
-      <div class="step-number">01</div>
-      <div>
-        <h3>Formulario de contacto</h3>
-        <p>
-          Nombre, teléfono, interés y mensaje,
-          preparados para enviarse por WhatsApp.
-        </p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-number">02</div>
-      <div>
-        <h3>Formulario personalizado</h3>
-        <p>
-          Preguntas adaptadas a citas, servicios,
-          cotizaciones o necesidades específicas.
-        </p>
-      </div>
-    </div>
-
-  </div>
-
-  <p style="font-size:11px;margin-top:18px">
-    El visitante confirma el envío desde WhatsApp.
-    No se incluye una base de datos automática.
-  </p>
-
-</section>
-
-<!-- SERVICIOS ADICIONALES -->
-
-<section class="section">
-
-  <div class="eyebrow">Más soluciones</div>
-
-  <h2>Impulsamos tu presencia digital.</h2>
-
-  <div class="grid">
-
-    <div class="card">
-      <h3>Identidad visual</h3>
-      <p>
-        Desarrollo de logotipos
-        e identidad personalizada.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Páginas web</h3>
-      <p>
-        Soluciones digitales para presentar tu negocio.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Redes sociales</h3>
-      <p>
-        Apoyo para iniciar tu presencia digital.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Networking empresarial</h3>
-      <p>
-        Estamos desarrollando una comunidad
-        de empresas y profesionistas.
-      </p>
-    </div>
-
-  </div>
-
-  <p style="font-size:11px;margin-top:18px">
-    Servicios cotizados por separado.
-    La comunidad se encuentra en desarrollo.
-  </p>
-
-</section>
-
-<!-- FUNDADOR -->
-
-<section class="section alt">
-
-  <div class="eyebrow">Nuestra historia</div>
-
-  <h2>Detrás de NexID Business.</h2>
-
-  <div class="founder">
-
-    <img
-      src="carlos-foto.jpeg"
-      alt="Carlos Torres, fundador de NexID Business"
-    >
-
-    <div>
-
-      <div class="eyebrow">Fundador</div>
-
-      <h3>Carlos Torres</h3>
-
-      <p>
-        Empresario enfocado en el desarrollo
-        de negocios, la innovación
-        y las relaciones empresariales.
-      </p>
-
-      <p>
-        NexID Business nace para facilitar conexiones
-        y fortalecer la presencia digital
-        de los negocios.
-      </p>
-
-      <a href="https://nexidbusiness-commits.github.io/carlos/">
-        Conoce mi perfil profesional ↗️
-      </a>
-
-    </div>
-  </div>
-
-</section>
-
-<!-- PRECIOS -->
-
-<section class="section" id="precios">
-
-  <div class="eyebrow">Inversión</div>
-
-  <h2>
-    Comienza a conectar de forma inteligente.
-  </h2>
-
-  <div class="price-card">
-
-    <div class="eyebrow">Paquete NexID</div>
-
-    <div class="price">
-      $750 <small>MXN</small>
-    </div>
-
-    <p>
-      Tu identidad digital, lista para compartir.
-    </p>
-
-    <ul class="included">
-      <li>1 tarjeta física con tecnología NFC</li>
-      <li>Código QR funcional</li>
-      <li>Perfil digital personalizado</li>
-      <li>Hasta 5 botones de contacto o enlaces</li>
-      <li>2 años de servicio digital incluidos</li>
-    </ul>
-
-    <div class="price-note">
-      Promoción de lanzamiento.
-      Funciones adicionales se cotizan por separado.
-    </div>
-
-  </div>
-
-  <div style="margin-top:25px">
-
-    <div class="addon">
-      <div>
-        <strong>Botón adicional</strong>
-        <p>
-          Enlace simple después de los cinco incluidos.
-        </p>
-      </div>
-      <span>$50 MXN</span>
-    </div>
-
-    <div class="addon">
-      <div>
-        <strong>Formulario de contacto</strong>
-        <p>Solicitud preparada para WhatsApp.</p>
-      </div>
-      <span>$150 MXN</span>
-    </div>
-
-    <div class="addon">
-      <div>
-        <strong>Formulario personalizado</strong>
-        <p>Preguntas adaptadas a tu negocio.</p>
-      </div>
-      <span>$250 MXN</span>
-    </div>
-
-    <div class="addon">
-      <div>
-        <strong>Renovación anual</strong>
-        <p>Después de los primeros dos años.</p>
-      </div>
-      <span>$249 MXN</span>
-    </div>
-
-  </div>
-
-  <p style="font-size:11px;margin-top:18px">
-    La renovación mantiene el perfil y las funciones
-    contratadas. No incluye cambios ilimitados,
-    nuevas funciones ni reposición física.
-  </p>
-
-</section>
-
-<!-- CONFIGURADOR -->
 
 <section class="section alt" id="crear">
+<div class="section-heading">
+<div class="eyebrow">Diseñado para ti</div>
+<h2>Crea tu NexID.</h2>
+<p>Personaliza tu tarjeta y conoce tu inversión al instante.</p>
+</div>
 
-  <div class="eyebrow">Crea tu NexID</div>
+<form class="configurator" id="nexForm">
+<div class="form-section">
+<div class="form-heading"><span>01</span><h3>Selecciona tu paquete</h3></div>
+<div class="plan-options">
+<label class="plan-option">
+<input type="radio" name="plan" value="essential" checked>
+<div><strong>NexID Essential</strong><small>Tarjeta con logotipo NexID.</small></div>
+<div class="plan-price">$750</div>
+</label>
+<label class="plan-option">
+<input type="radio" name="plan" value="professional">
+<div><strong>NexID Professional</strong><small>Tarjeta con tu propio logotipo.</small></div>
+<div class="plan-price">$950</div>
+</label>
+</div>
+</div>
 
-  <h2>Personaliza tu tarjeta inteligente.</h2>
+<div class="form-section">
+<div class="form-heading"><span>02</span><h3>Personaliza tu perfil digital</h3></div>
+<div class="selection-header">
+<strong>Selecciona tus botones</strong>
+<span class="counter" id="buttonCounter">1 seleccionado</span>
+</div>
+<div class="options" id="buttonOptions">
+<label class="option"><input type="checkbox" name="boton" value="WhatsApp" checked><i class="fa-brands fa-whatsapp"></i> WhatsApp</label>
+<label class="option"><input type="checkbox" name="boton" value="Llamadas"><i class="fa-solid fa-phone"></i> Llamadas</label>
+<label class="option"><input type="checkbox" name="boton" value="Correo electrónico"><i class="fa-regular fa-envelope"></i> Correo electrónico</label>
+<label class="option"><input type="checkbox" name="boton" value="Instagram"><i class="fa-brands fa-instagram"></i> Instagram</label>
+<label class="option"><input type="checkbox" name="boton" value="Facebook"><i class="fa-brands fa-facebook-f"></i> Facebook</label>
+<label class="option"><input type="checkbox" name="boton" value="TikTok"><i class="fa-brands fa-tiktok"></i> TikTok</label>
+<label class="option"><input type="checkbox" name="boton" value="LinkedIn"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</label>
+<label class="option"><input type="checkbox" name="boton" value="Ubicación"><i class="fa-solid fa-location-dot"></i> Ubicación</label>
+<label class="option"><input type="checkbox" name="boton" value="Página web"><i class="fa-solid fa-globe"></i> Página web</label>
+<label class="option"><input type="checkbox" name="boton" value="Reseñas de Google"><i class="fa-regular fa-star"></i> Reseñas de Google</label>
+</div>
+<div class="progress" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+<div class="button-status" id="buttonStatus" aria-live="polite">1 de 5 botones incluidos.</div>
+<div id="dynamicBox">
+<div class="field-label" style="margin-top:23px">Datos de tus botones</div>
+<p class="help">Si todavía no tienes algún enlace, puedes dejarlo pendiente.</p>
+<div class="dynamic-fields" id="dynamicFields"></div>
+</div>
+<div class="dynamic-fields" id="customFields"></div>
+<button type="button" class="add-custom" id="addCustom"><i class="fa-solid fa-plus"></i> Agregar botón personalizado</button>
+<p class="help" style="margin-bottom:0">Por ejemplo: catálogo, menú digital, reservaciones o portafolio.</p>
+</div>
 
-  <p class="section-intro">
-    Selecciona tus botones y proporciona sus enlaces.
-    Así podremos preparar tu perfil digital
-    más fácilmente.
-  </p>
+<div class="form-section">
+<div class="form-heading"><span>03</span><h3>Servicios adicionales</h3></div>
+<div class="service-block">
+<div class="service-title">Creación y configuración de redes sociales</div>
+<p class="help">$280 MXN por plataforma. Selecciona únicamente las cuentas que necesitas que configuremos.</p>
+<div class="options">
+<label class="option"><input type="checkbox" name="socialService" value="Instagram"><i class="fa-brands fa-instagram"></i> Instagram</label>
+<label class="option"><input type="checkbox" name="socialService" value="Facebook"><i class="fa-brands fa-facebook-f"></i> Facebook</label>
+<label class="option"><input type="checkbox" name="socialService" value="TikTok"><i class="fa-brands fa-tiktok"></i> TikTok</label>
+<label class="option"><input type="checkbox" name="socialService" value="LinkedIn"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</label>
+</div>
+</div>
+<div class="service-single">
+<label class="option">
+<input type="checkbox" id="googleService">
+<i class="fa-brands fa-google"></i>
+<div>Perfil de Empresa en Google<div style="font-size:11px;color:var(--gold-light);margin-top:5px">$280 MXN</div></div>
+</label>
+</div>
+<div class="service-block">
+<div class="field">
+<label for="formulario">Formularios inteligentes</label>
+<select id="formulario">
+<option value="none">Sin formulario</option>
+<option value="basic">Formulario de contacto — A cotizar</option>
+<option value="custom">Formulario personalizado — A cotizar</option>
+</select>
+</div>
+<div class="field" id="formDetailsBox" hidden>
+<label for="formDetails">¿Qué información necesitas solicitar?</label>
+<textarea id="formDetails" maxlength="500" placeholder="Ejemplo: nombre, teléfono, servicio de interés o fecha de cita."></textarea>
+<p class="help">Las solicitudes se preparan para enviarse mediante WhatsApp. No incluyen una base de datos automática.</p>
+</div>
+</div>
+</div>
 
-  <form class="configurator" id="nexForm">
+<div class="form-section">
+<div class="form-heading"><span>04</span><h3>Tus datos</h3></div>
+<div class="field-grid">
+<div class="field">
+<label for="nombre">Nombre completo *</label>
+<input id="nombre" type="text" required maxlength="100" autocomplete="name" placeholder="Tu nombre">
+</div>
+<div class="field">
+<label for="empresa">Empresa o negocio *</label>
+<input id="empresa" type="text" required maxlength="100" autocomplete="organization" placeholder="Nombre de tu negocio">
+</div>
+<div class="field">
+<label for="puesto">Puesto o actividad</label>
+<input id="puesto" type="text" maxlength="100" autocomplete="organization-title" placeholder="Ejemplo: Director">
+</div>
+<div class="field">
+<label for="contacto">Tu WhatsApp *</label>
+<input id="contacto" type="tel" required maxlength="20" autocomplete="tel" placeholder="Número de contacto">
+</div>
+</div>
+<div class="field" style="margin-top:18px">
+<label for="comentarios">Comentarios adicionales</label>
+<textarea id="comentarios" maxlength="500" placeholder="Cuéntanos si necesitas algo especial."></textarea>
+</div>
+</div>
 
-    <div class="field">
-      <label for="nombre">Nombre completo *</label>
-      <input
-        id="nombre"
-        type="text"
-        required
-        maxlength="100"
-        autocomplete="name"
-      >
-    </div>
-
-    <div class="field">
-      <label for="empresa">Empresa o negocio *</label>
-      <input
-        id="empresa"
-        type="text"
-        required
-        maxlength="100"
-      >
-    </div>
-
-    <div class="field">
-      <label for="puesto">Puesto o actividad</label>
-      <input
-        id="puesto"
-        type="text"
-        maxlength="100"
-      >
-    </div>
-
-    <div class="field">
-      <label for="contacto">Tu WhatsApp *</label>
-      <input
-        id="contacto"
-        type="tel"
-        required
-        maxlength="20"
-        autocomplete="tel"
-      >
-    </div>
-
-    <div class="field">
-
-      <label>
-        Selecciona los botones que deseas
-      </label>
-
-      <div class="options">
-
-        <label class="option">
-          <input
-            type="checkbox"
-            name="boton"
-            value="WhatsApp"
-          >
-          WhatsApp
-        </label>
-
-        <label class="option">
-          <input
-            type="checkbox"
-            name="boton"
-            value="Llamar"
-          >
-          Llamar
-        </label>
-
-        <label class="option">
-          <input
-            type="checkbox"
-            name="boton"
-            value="Correo"
-          >
-          Correo
-        </label>
-
-        <label class="option">
-          <input
-            type="checkbox"
-            name="boton"
-            value="Instagram"
-          >
-          Instagram
-        </label>
-
-        <label class="option">
-          <input
-            type="checkbox"
-            name="boton"
-            value="Facebook"
-          >
-          Facebook
-        </label>
-
-        <label class="option">
-          <input
-            type="checkbox"
-            name="boton"
-            value="TikTok"
-          >
-          TikTok
-        </label>
-
-        <label class="option">
-          <input
-            type="checkbox"
-            name="boton"
-            value="LinkedIn"
-          >
-          LinkedIn
-        </label>
-
-        <label class="option">
-          <input
-            type="checkbox"
-            name="boton"
-            value="Ubicación"
-          >
-          Ubicación
-        </label>
-
-        <label class="option">
-          <input
-            type="checkbox"
-            name="boton"
-            value="Página web"
-          >
-          Página web
-        </label>
-
-      </div>
-
-    </div>
-
-    <!-- CAMPOS PARA ENLACES -->
-
-    <div class="field">
-
-      <label>
-        Enlaces y datos de tus botones
-      </label>
-
-      <p style="font-size:11px;margin:0 0 12px">
-        Los campos aparecerán al seleccionar
-        cada botón. Si aún no tienes algún enlace,
-        puedes dejarlo pendiente.
-      </p>
-
-      <div
-        class="dynamic-fields"
-        id="dynamicFields"
-      ></div>
-
-    </div>
-
-    <!-- ENLACES PERSONALIZADOS -->
-
-    <div class="field">
-
-      <label for="customCount">
-        Enlaces personalizados adicionales
-      </label>
-
-      <input
-        id="customCount"
-        type="number"
-        min="0"
-        max="15"
-        value="0"
-      >
-
-      <p style="font-size:11px">
-        Podrás indicar el nombre del botón
-        y su enlace. Cada uno cuenta dentro
-        del total de botones.
-      </p>
-
-      <div
-        class="dynamic-fields"
-        id="customFields"
-      ></div>
-
-    </div>
-
-    <!-- FORMULARIO ADICIONAL -->
-
-    <div class="field">
-
-      <label for="formulario">
-        ¿Deseas integrar un formulario?
-      </label>
-
-      <select id="formulario">
-        <option value="0">
-          Sin formulario
-        </option>
-        <option value="150">
-          Formulario de contacto (+$150)
-        </option>
-        <option value="250">
-          Formulario personalizado (+$250)
-        </option>
-      </select>
-
-    </div>
-
-    <div
-      class="field"
-      id="formDetailsBox"
-      hidden
-    >
-
-      <label for="formDetails">
-        ¿Qué información necesitas solicitar?
-      </label>
-
-      <textarea
-        id="formDetails"
-        maxlength="500"
-        placeholder="Ejemplo: nombre, fecha de evento, número de invitados y ubicación."
-      ></textarea>
-
-    </div>
-
-    <!-- RESUMEN DE PRECIO -->
-
-    <div class="summary">
-
-      <div class="summary-row">
-        <span>Paquete NexID</span>
-        <strong>$750</strong>
-      </div>
-
-      <div class="summary-row">
-        <span>Botones seleccionados</span>
-        <strong id="cantidadBotones">0</strong>
-      </div>
-
-      <div class="summary-row">
-        <span>Botones adicionales cobrables</span>
-        <strong id="precioExtras">$0</strong>
-      </div>
-
-      <div class="summary-row">
-        <span>Formulario</span>
-        <strong id="precioFormulario">$0</strong>
-      </div>
-
-      <div class="summary-total">
-        <span>Total estimado</span>
-        <strong id="total">$750</strong>
-      </div>
-
-    </div>
-
-    <button
-      class="btn primary full"
-      type="submit"
-    >
-      Enviar solicitud por WhatsApp ↗️
-    </button>
-
-    <p style="font-size:11px;text-align:center;margin:15px 0 0">
-      Se abrirá WhatsApp con tus datos y enlaces.
-      Debes confirmar el envío.
-    </p>
-
-  </form>
-
+<div class="summary" aria-live="polite">
+<h3>Resumen de tu inversión</h3>
+<div class="summary-row"><span id="summaryPlan">NexID Essential</span><strong id="summaryBase">$750</strong></div>
+<div class="summary-row"><span>Botones seleccionados</span><strong id="summaryCount">1</strong></div>
+<div class="summary-row"><span id="summaryExtraLabel">Botones adicionales (0)</span><strong id="summaryExtras">$0</strong></div>
+<div class="summary-row"><span>Configuración de redes</span><strong id="summarySocial">$0</strong></div>
+<div class="summary-row"><span>Perfil de Empresa en Google</span><strong id="summaryGoogle">$0</strong></div>
+<div class="summary-row" id="summaryFormRow" hidden><span>Formulario inteligente</span><strong>A cotizar</strong></div>
+<div class="summary-total">
+<span id="totalLabel">Total estimado</span>
+<strong><span id="total" style="font-size:inherit;color:inherit">$750</span> <small>MXN</small></strong>
+</div>
+<p class="summary-note" id="formQuoteNote" hidden>El subtotal no incluye el formulario. Su precio se confirmará por WhatsApp.</p>
+<p class="summary-note">Renovación anual de $680 MXN no incluida.</p>
+</div>
+<button class="btn primary full" type="submit"><i class="fa-brands fa-whatsapp"></i> Enviar solicitud por WhatsApp</button>
+<p class="help" style="text-align:center;margin-bottom:0">Se abrirá WhatsApp con tu selección, datos y cotización. Confirma el envío.</p>
+</form>
 </section>
 
-<!-- PAGOS DE NEXID BUSINESS -->
-
-<section class="section" id="pagos">
-
-  <div class="eyebrow">
-    Métodos de pago
-  </div>
-
-  <h2>
-    Paga tu NexID por transferencia.
-  </h2>
-
-  <p class="section-intro">
-    Una vez confirmados los detalles de tu pedido,
-    puedes realizar tu transferencia y enviarnos
-    el comprobante por WhatsApp.
-  </p>
-
-  <div class="payment-card">
-
-    <div class="payment-line">
-      <span class="payment-label">
-        Institución
-      </span>
-
-      <div class="payment-value">
-        Mercado Pago
-      </div>
-    </div>
-
-    <div class="payment-line">
-      <span class="payment-label">
-        Beneficiario
-      </span>
-
-      <div class="payment-value">
-        Carlos Torres
-      </div>
-    </div>
-
-    <div class="payment-line">
-      <span class="payment-label">
-        CLABE interbancaria
-      </span>
-
-      <div
-        class="payment-value clabe-value"
-        id="clabeVisible"
-      >
-        722969010625850785
-      </div>
-    </div>
-
-    <div class="payment-actions">
-
-      <button
-        type="button"
-        class="btn primary full"
-        id="copyClabe"
-      >
-        Copiar CLABE
-      </button>
-
-      <a
-        class="btn full"
-        href="https://wa.me/524446669557?text=Hola%2C%20quiero%20enviar%20mi%20comprobante%20de%20transferencia%20de%20NexID%20Business."
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Enviar comprobante por WhatsApp ↗️
-      </a>
-
-    </div>
-
-    <div
-      class="payment-feedback"
-      id="copyStatus"
-      role="status"
-      aria-live="polite"
-    ></div>
-
-    <p style="font-size:11px;margin:10px 0 0">
-      Verifica los datos antes de transferir.
-      El envío del comprobante no confirma
-      automáticamente la recepción del pago.
-    </p>
-
-  </div>
-
+<section class="section" id="fundador">
+<div class="section-heading">
+<div class="eyebrow">Nuestra historia</div>
+<h2>Detrás de NexID Business.</h2>
+</div>
+<div class="founder">
+<img src="carlos-foto.jpeg" alt="Carlos Torres, fundador de NexID Business" width="160" height="205" loading="lazy" decoding="async">
+<div>
+<div class="eyebrow">Fundador</div>
+<h3>Carlos Torres</h3>
+<p>Empresario enfocado en el desarrollo de negocios, la innovación y las relaciones empresariales.</p>
+<p>NexID Business nace para transformar la manera en que las personas y los negocios se conectan.</p>
+<a class="founder-link" href="https://nexidbusiness-commits.github.io/carlos/">Conoce mi perfil profesional <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+</div>
+</div>
 </section>
 
-<!-- PREGUNTAS FRECUENTES -->
-
-<section class="section faq alt">
-
-  <div class="eyebrow">
-    Preguntas frecuentes
-  </div>
-
-  <h2>
-    Todo lo que necesitas saber.
-  </h2>
-
-  <details>
-    <summary>
-      ¿Necesito descargar una aplicación?
-    </summary>
-
-    <p>
-      No. El perfil se abre desde el navegador.
-      Para usar NFC, el teléfono debe ser compatible.
-    </p>
-  </details>
-
-  <details>
-    <summary>
-      ¿Qué pasa si un teléfono no tiene NFC?
-    </summary>
-
-    <p>
-      Puede utilizar el código QR.
-    </p>
-  </details>
-
-  <details>
-    <summary>
-      ¿Puedo actualizar mis datos?
-    </summary>
-
-    <p>
-      Sí. Podemos modificar el perfil manteniendo
-      el mismo enlace. Los cambios se cotizan
-      según su alcance.
-    </p>
-  </details>
-
-  <details>
-    <summary>
-      ¿Qué incluyen los dos años?
-    </summary>
-
-    <p>
-      Disponibilidad del perfil y las funciones
-      contratadas durante el periodo inicial.
-    </p>
-  </details>
-
-  <details>
-    <summary>
-      ¿Qué sucede después de los dos años?
-    </summary>
-
-    <p>
-      La renovación anual cuesta $249 MXN.
-      Las condiciones de vencimiento y reactivación
-      se informarán al contratar.
-    </p>
-  </details>
-
-  <details>
-    <summary>
-      ¿Puedo enviar mi solicitud sin todos los enlaces?
-    </summary>
-
-    <p>
-      Sí. Los datos faltantes se marcarán como pendientes
-      y podrás proporcionarlos posteriormente.
-    </p>
-  </details>
-
-  <details>
-    <summary>
-      ¿El pago se confirma automáticamente?
-    </summary>
-
-    <p>
-      No. Debes enviar el comprobante por WhatsApp
-      y esperar nuestra confirmación después
-      de verificar la transferencia.
-    </p>
-  </details>
-
+<section class="section alt" id="pagos">
+<div class="section-heading">
+<div class="eyebrow">Contratación</div>
+<h2>Realiza tu pago.</h2>
+<p>Una vez confirmado tu pedido, realiza tu transferencia.</p>
+</div>
+<div class="payment-wrapper">
+<details class="accordion">
+<summary><i class="fa-solid fa-building-columns"></i> Ver datos de transferencia</summary>
+<div class="accordion-content">
+<div class="payment-card">
+<div class="payment-line">
+<span class="payment-label">Institución</span>
+<div class="payment-value">Mercado Pago</div>
+</div>
+<div class="payment-line">
+<span class="payment-label">Beneficiario</span>
+<div class="payment-value">Carlos Torres</div>
+</div>
+<div class="payment-line">
+<span class="payment-label">CLABE interbancaria</span>
+<div class="payment-value clabe-value" id="clabeVisible">722969010625850785</div>
+</div>
+<div class="payment-actions">
+<button type="button" class="btn primary full" id="copyClabe"><i class="fa-regular fa-copy"></i> Copiar CLABE</button>
+<a class="btn outline full" href="https://wa.me/524446669557?text=Hola%2C%20quiero%20enviar%20mi%20comprobante%20de%20transferencia%20de%20NexID%20Business." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Enviar comprobante</a>
+</div>
+<div class="payment-feedback" id="copyStatus" role="status" aria-live="polite"></div>
+<p style="font-size:10px;margin-bottom:0">Verifica los datos antes de transferir. El pago se confirma después de verificar la recepción de la transferencia.</p>
+</div>
+</div>
+</details>
+</div>
 </section>
 
-<!-- CONTACTO -->
-
-<section class="section">
-
-  <div class="eyebrow">Hablemos</div>
-
-  <h2>
-    Tu próxima conexión comienza aquí.
-  </h2>
-
-  <p>
-    ¿Tienes preguntas o buscas una solución
-    personalizada para tu negocio?
-  </p>
-
-  <div class="buttons">
-
-    <a
-      class="btn primary"
-      href="https://wa.me/524446669557?text=Hola%2C%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20NexID%20Business."
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Contactar por WhatsApp
-    </a>
-
-    <a
-      class="btn"
-      href="https://www.instagram.com/nexid_business/"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Instagram
-    </a>
-
-  </div>
-
+<section class="section" id="preguntas">
+<div class="section-heading">
+<div class="eyebrow">Resolvemos tus dudas</div>
+<h2>Preguntas frecuentes.</h2>
+</div>
+<div class="faq">
+<details>
+<summary>¿Necesito descargar una aplicación?</summary>
+<p>No. Tu perfil digital se abre directamente desde el navegador del teléfono.</p>
+</details>
+<details>
+<summary>¿Qué pasa si el celular no tiene NFC?</summary>
+<p>Puedes utilizar el código QR de tu tarjeta inteligente.</p>
+</details>
+<details>
+<summary>¿Cuál es la diferencia entre los paquetes?</summary>
+<p>Essential incluye una tarjeta física con el logotipo NexID. Professional permite personalizarla con el logotipo y la identidad de tu negocio. Ambos incluyen NFC, QR y perfil digital con cinco botones.</p>
+</details>
+<details>
+<summary>¿Puedo agregar más de cinco botones?</summary>
+<p>Sí. Cada botón digital adicional tiene un costo de $50 MXN.</p>
+</details>
+<details>
+<summary>¿Puedo actualizar mi información?</summary>
+<p>Sí. Podemos actualizar tu perfil manteniendo el mismo enlace. Las modificaciones se cotizan según su alcance.</p>
+</details>
+<details>
+<summary>¿Cuánto cuesta la renovación anual?</summary>
+<p>La renovación anual es de $680 MXN. Mantiene disponible tu perfil digital y las funciones contratadas. No incluye nuevas funciones, modificaciones ilimitadas ni reposición de la tarjeta física.</p>
+</details>
+<details>
+<summary>¿Necesito tener todos mis enlaces?</summary>
+<p>No. Puedes enviar tu solicitud y proporcionarnos los datos pendientes posteriormente.</p>
+</details>
+<details>
+<summary>¿Agregar Instagram es lo mismo que crear una cuenta?</summary>
+<p>No. Si ya tienes Instagram, puedes integrarlo como uno de tus cinco botones incluidos. Si necesitas que creemos y configuremos tu cuenta, el servicio cuesta $280 MXN.</p>
+</details>
+<details>
+<summary>¿Cómo funcionan los formularios inteligentes?</summary>
+<p>Permiten recopilar datos de contacto, solicitudes, citas o información específica. El visitante confirma el envío por WhatsApp. Se cotizan según las necesidades del negocio.</p>
+</details>
+<details>
+<summary>¿Mi pago se confirma automáticamente?</summary>
+<p>No. Envía tu comprobante por WhatsApp y espera nuestra confirmación después de verificar la transferencia.</p>
+</details>
+</div>
 </section>
 
-<!-- FIRMA OFICIAL -->
+<section class="section contact">
+<div class="eyebrow">El futuro de tus conexiones</div>
+<h2>Tu próxima conexión<br><span class="gradient-text">comienza aquí.</span></h2>
+<div class="buttons">
+<a class="btn primary" href="https://wa.me/524446669557?text=Hola%2C%20me%20gustar%C3%ADa%20conocer%20m%C3%A1s%20sobre%20NexID%20Business." target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Hablemos</a>
+<a class="btn outline" href="https://www.instagram.com/nexid_business/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> Instagram</a>
+</div>
+</section>
 
 <footer class="nexid-brand">
-
-  <img
-    class="powered"
-    src="powered-by-nexid.jpeg"
-    alt="Powered by NexID"
-  >
-
-  <div class="footer-links">
-
-    <a
-      href="https://www.instagram.com/nexid_business/"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      Instagram
-    </a>
-
-    <a href="https://nexidbusiness-commits.github.io/carlos/">
-      Fundador
-    </a>
-
-    <a href="#inicio">
-      Volver al inicio ↑
-    </a>
-
-  </div>
-
-  <div class="footer-note">
-    NexID Business · Identidad digital y networking
-  </div>
-
+<img class="powered" src="powered-by-nexid.jpeg" alt="Powered by NexID" loading="lazy" decoding="async">
+<div class="footer-links">
+<a href="https://www.instagram.com/nexid_business/" target="_blank" rel="noopener noreferrer">Instagram</a>
+<a href="https://nexidbusiness-commits.github.io/carlos/">Fundador</a>
+<a href="#inicio">Volver al inicio ↑</a>
+</div>
+<div class="footer-note">NexID Business · Identidad digital y networking</div>
 </footer>
-
 </main>
 
 <script>
 "use strict";
-
-/* CONFIGURACIÓN GENERAL */
-
-const CONFIG = {
-  whatsapp:"524446669557",
-  clabe:"722969010625850785",
-  precioBase:750,
-  botonesIncluidos:5,
-  precioBotonExtra:50
+const CONFIG={
+whatsapp:"524446669557",
+clabe:"722969010625850785",
+botonesIncluidos:5,
+precioBotonExtra:50,
+precioRedSocial:280,
+precioGoogle:280,
+renovacionAnual:680,
+planes:{
+essential:{nombre:"NexID Essential",precio:750},
+professional:{nombre:"NexID Professional",precio:950}
+}
 };
 
-/* DATOS DE CADA BOTÓN */
-
-const BUTTON_INFO = {
-
-  "WhatsApp":{
-    label:"Número de WhatsApp",
-    placeholder:"4441234567",
-    type:"tel"
-  },
-
-  "Llamar":{
-    label:"Número telefónico",
-    placeholder:"4441234567",
-    type:"tel"
-  },
-
-  "Correo":{
-    label:"Correo electrónico",
-    placeholder:"contacto@empresa.com",
-    type:"email"
-  },
-
-  "Instagram":{
-    label:"Enlace de Instagram",
-    placeholder:"https://instagram.com/tuempresa",
-    type:"url"
-  },
-
-  "Facebook":{
-    label:"Enlace de Facebook",
-    placeholder:"https://facebook.com/tuempresa",
-    type:"url"
-  },
-
-  "TikTok":{
-    label:"Enlace de TikTok",
-    placeholder:"https://tiktok.com/@tuempresa",
-    type:"url"
-  },
-
-  "LinkedIn":{
-    label:"Enlace de LinkedIn",
-    placeholder:"https://linkedin.com/in/usuario",
-    type:"url"
-  },
-
-  "Ubicación":{
-    label:"Enlace de Google Maps o Apple Maps",
-    placeholder:"https://maps.google.com/...",
-    type:"url"
-  },
-
-  "Página web":{
-    label:"Enlace de página web",
-    placeholder:"https://tuempresa.com",
-    type:"url"
-  }
-
+const BUTTON_INFO={
+"WhatsApp":{label:"Número de WhatsApp",placeholder:"4441234567",type:"tel"},
+"Llamadas":{label:"Número telefónico",placeholder:"4441234567",type:"tel"},
+"Correo electrónico":{label:"Correo electrónico",placeholder:"contacto@empresa.com",type:"email"},
+"Instagram":{label:"Enlace de Instagram",placeholder:"https://instagram.com/tuempresa",type:"url"},
+"Facebook":{label:"Enlace de Facebook",placeholder:"https://facebook.com/tuempresa",type:"url"},
+"TikTok":{label:"Enlace de TikTok",placeholder:"https://tiktok.com/@tuempresa",type:"url"},
+"LinkedIn":{label:"Enlace de LinkedIn",placeholder:"https://linkedin.com/in/usuario",type:"url"},
+"Ubicación":{label:"Enlace de Google Maps o Apple Maps",placeholder:"https://maps.app.goo.gl/...",type:"url"},
+"Página web":{label:"Enlace de página web",placeholder:"https://tuempresa.com",type:"url"},
+"Reseñas de Google":{label:"Enlace directo para dejar reseñas",placeholder:"https://g.page/r/...",type:"url"}
 };
 
-/* ELEMENTOS DEL FORMULARIO */
+const $=id=>document.getElementById(id);
+const nexForm=$("nexForm");
+const planInputs=Array.from(document.querySelectorAll('input[name="plan"]'));
+const buttonChecks=Array.from(document.querySelectorAll('input[name="boton"]'));
+const socialChecks=Array.from(document.querySelectorAll('input[name="socialService"]'));
+const dynamicFields=$("dynamicFields");
+const customFields=$("customFields");
+const formSelect=$("formulario");
+const googleService=$("googleService");
+const buttonValues=Object.create(null);
+let customButtons=[];
+let nextCustomId=1;
 
-const checks = Array.from(
-  document.querySelectorAll(
-    'input[name="boton"]'
-  )
-);
-
-const dynamicFields =
-  document.getElementById("dynamicFields");
-
-const customFields =
-  document.getElementById("customFields");
-
-const customCountInput =
-  document.getElementById("customCount");
-
-const formSelect =
-  document.getElementById("formulario");
-
-const formDetailsBox =
-  document.getElementById("formDetailsBox");
-
-const buttonValues = {};
-const customValues = [];
-
-/* FUNCIONES AUXILIARES */
-
-function money(value) {
-  return "$" + value.toLocaleString("es-MX");
+function money(value){
+return "$"+Number(value).toLocaleString("es-MX");
 }
 
-function safeCount() {
-  const n = Number(customCountInput.value);
-
-  return Number.isFinite(n)
-    ? Math.min(15,Math.max(0,Math.floor(n)))
-    : 0;
+function getPlanKey(){
+const selected=planInputs.find(input=>input.checked);
+return selected?selected.value:"essential";
 }
 
-function selectedButtons() {
-  return checks
-    .filter(check => check.checked)
-    .map(check => check.value);
+function selectedButtons(){
+return buttonChecks.filter(input=>input.checked).map(input=>input.value);
 }
 
-function createInput(
-  id,
-  type,
-  placeholder,
-  value,
-  maxLength
-) {
-
-  const input = document.createElement("input");
-
-  input.id = id;
-  input.type = type;
-  input.placeholder = placeholder;
-  input.value = value || "";
-  input.maxLength = maxLength;
-  input.autocomplete = "off";
-
-  return input;
+function selectedSocials(){
+return socialChecks.filter(input=>input.checked).map(input=>input.value);
 }
 
-function createLabel(text,forId) {
-
-  const label = document.createElement("label");
-
-  label.textContent = text;
-  label.htmlFor = forId;
-
-  return label;
+function createInput(id,type,placeholder,value,maxLength){
+const input=document.createElement("input");
+input.id=id;
+input.type=type;
+input.placeholder=placeholder;
+input.value=value||"";
+input.maxLength=maxLength;
+input.autocomplete="off";
+return input;
 }
 
-/* CAMPOS DINÁMICOS */
-
-function renderButtonFields() {
-
-  dynamicFields.replaceChildren();
-
-  selectedButtons().forEach((name,index) => {
-
-    const info = BUTTON_INFO[name];
-
-    const id = "button-data-" + index;
-
-    const box = document.createElement("div");
-    box.className = "dynamic-item";
-
-    const label = createLabel(info.label,id);
-
-    const input = createInput(
-      id,
-      info.type,
-      info.placeholder,
-      buttonValues[name] || "",
-      500
-    );
-
-    input.addEventListener("input",() => {
-      buttonValues[name] = input.value;
-    });
-
-    const help = document.createElement("small");
-
-    help.textContent =
-      "Si todavía no tienes este dato, puedes dejarlo pendiente.";
-
-    box.append(label,input,help);
-
-    dynamicFields.appendChild(box);
-
-  });
-
-  calculate();
+function createLabel(text,id){
+const label=document.createElement("label");
+label.textContent=text;
+label.htmlFor=id;
+return label;
 }
 
-/* ENLACES PERSONALIZADOS */
-
-function renderCustomFields() {
-
-  const count = safeCount();
-
-  customFields.replaceChildren();
-
-  for(let i=0;i<count;i++) {
-
-    if(!customValues[i]) {
-      customValues[i] = {
-        name:"",
-        url:""
-      };
-    }
-
-    const box = document.createElement("div");
-    box.className = "dynamic-item";
-
-    const title = document.createElement("label");
-    title.textContent = "Enlace personalizado " + (i+1);
-
-    const row = document.createElement("div");
-    row.className = "custom-row";
-
-    const nameInput = createInput(
-      "custom-name-" + i,
-      "text",
-      "Nombre del botón",
-      customValues[i].name,
-      70
-    );
-
-    const urlInput = createInput(
-      "custom-url-" + i,
-      "url",
-      "https://...",
-      customValues[i].url,
-      500
-    );
-
-    nameInput.setAttribute(
-      "aria-label",
-      "Nombre del botón personalizado " + (i+1)
-    );
-
-    urlInput.setAttribute(
-      "aria-label",
-      "URL del botón personalizado " + (i+1)
-    );
-
-    nameInput.addEventListener("input",() => {
-      customValues[i].name = nameInput.value;
-    });
-
-    urlInput.addEventListener("input",() => {
-      customValues[i].url = urlInput.value;
-    });
-
-    row.append(nameInput,urlInput);
-    box.append(title,row);
-
-    customFields.appendChild(box);
-
-  }
-
-  calculate();
-}
-
-/* CALCULADORA */
-
-function calculate() {
-
-  const selected = selectedButtons();
-
-  const customCount = safeCount();
-
-  const totalButtons =
-    selected.length + customCount;
-
-  const paidButtons = Math.max(
-    0,
-    totalButtons - CONFIG.botonesIncluidos
-  );
-
-  const extraCost =
-    paidButtons * CONFIG.precioBotonExtra;
-
-  const formCost =
-    Number(formSelect.value) || 0;
-
-  const total =
-    CONFIG.precioBase +
-    extraCost +
-    formCost;
-
-  document.getElementById("cantidadBotones")
-    .textContent = totalButtons;
-
-  document.getElementById("precioExtras")
-    .textContent = money(extraCost);
-
-  document.getElementById("precioFormulario")
-    .textContent = money(formCost);
-
-  document.getElementById("total")
-    .textContent = money(total);
-
-  return {
-    selected,
-    customCount,
-    totalButtons,
-    paidButtons,
-    extraCost,
-    formCost,
-    total
-  };
-}
-
-/* ACTUALIZAR CONFIGURADOR */
-
-checks.forEach(check => {
-  check.addEventListener(
-    "change",
-    renderButtonFields
-  );
+document.querySelectorAll(".select-plan").forEach(link=>{
+link.addEventListener("click",()=>{
+const key=link.dataset.plan;
+planInputs.forEach(input=>{input.checked=input.value===key;});
+calculate();
+});
 });
 
-customCountInput.addEventListener(
-  "input",
-  renderCustomFields
+function renderButtonFields(){
+const selected=selectedButtons();
+dynamicFields.replaceChildren();
+$("dynamicBox").hidden=selected.length===0;
+selected.forEach((name,index)=>{
+const info=BUTTON_INFO[name];
+const id="button-data-"+index;
+const box=document.createElement("div");
+box.className="dynamic-item";
+const label=createLabel(info.label,id);
+const input=createInput(id,info.type,info.placeholder,buttonValues[name]||"",500);
+input.addEventListener("input",()=>{buttonValues[name]=input.value;});
+const help=document.createElement("small");
+help.textContent="Puedes dejar este dato pendiente.";
+box.append(label,input,help);
+dynamicFields.appendChild(box);
+});
+calculate();
+}
+
+function renderCustomFields(){
+customFields.replaceChildren();
+customButtons.forEach((item,index)=>{
+const box=document.createElement("div");
+box.className="dynamic-item";
+const header=document.createElement("div");
+header.className="custom-header";
+const title=document.createElement("strong");
+title.textContent="Botón personalizado "+(index+1);
+const remove=document.createElement("button");
+remove.type="button";
+remove.className="remove-button";
+remove.setAttribute("aria-label","Eliminar botón personalizado "+(index+1));
+const trashIcon=document.createElement("i");
+trashIcon.className="fa-regular fa-trash-can";
+remove.appendChild(trashIcon);
+remove.addEventListener("click",()=>{
+customButtons=customButtons.filter(button=>button.id!==item.id);
+renderCustomFields();
+});
+header.append(title,remove);
+const row=document.createElement("div");
+row.className="custom-row";
+const nameInput=createInput("custom-name-"+item.id,"text","Nombre del botón",item.name,70);
+nameInput.setAttribute("aria-label","Nombre del botón personalizado "+(index+1));
+const urlInput=createInput("custom-url-"+item.id,"url","https://...",item.url,500);
+urlInput.setAttribute("aria-label","Enlace del botón personalizado "+(index+1));
+nameInput.addEventListener("input",()=>{item.name=nameInput.value;});
+urlInput.addEventListener("input",()=>{item.url=urlInput.value;});
+row.append(nameInput,urlInput);
+box.append(header,row);
+customFields.appendChild(box);
+});
+calculate();
+}
+
+$("addCustom").addEventListener("click",()=>{
+const id=nextCustomId++;
+customButtons.push({id:id,name:"",url:""});
+renderCustomFields();
+const input=$("custom-name-"+id);
+if(input)input.focus();
+});
+
+function calculate(){
+const planKey=getPlanKey();
+const plan=CONFIG.planes[planKey];
+const selected=selectedButtons();
+const socials=selectedSocials();
+const totalButtons=selected.length+customButtons.length;
+const included=Math.min(totalButtons,CONFIG.botonesIncluidos);
+const extraButtons=Math.max(0,totalButtons-CONFIG.botonesIncluidos);
+const extraCost=extraButtons*CONFIG.precioBotonExtra;
+const socialCost=socials.length*CONFIG.precioRedSocial;
+const googleCost=googleService.checked?CONFIG.precioGoogle:0;
+const formRequested=formSelect.value!=="none";
+const total=plan.precio+extraCost+socialCost+googleCost;
+
+$("buttonCounter").textContent=totalButtons+(totalButtons===1?" seleccionado":" seleccionados");
+$("buttonStatus").textContent=included+" de 5 botones incluidos · "+extraButtons+(extraButtons===1?" adicional":" adicionales")+(extraButtons>0?" ("+money(extraCost)+" MXN)":"");
+$("buttonStatus").classList.toggle("extra",extraButtons>0);
+document.querySelectorAll(".progress span").forEach((bar,index)=>{
+bar.classList.toggle("active",index<included);
+});
+
+$("summaryPlan").textContent=plan.nombre;
+$("summaryBase").textContent=money(plan.precio);
+$("summaryCount").textContent=totalButtons;
+$("summaryExtraLabel").textContent="Botones adicionales ("+extraButtons+")";
+$("summaryExtras").textContent=money(extraCost);
+$("summarySocial").textContent=money(socialCost);
+$("summaryGoogle").textContent=money(googleCost);
+$("summaryFormRow").hidden=!formRequested;
+$("formQuoteNote").hidden=!formRequested;
+$("formDetailsBox").hidden=!formRequested;
+$("totalLabel").textContent=formRequested?"Subtotal estimado":"Total estimado";
+$("total").textContent=money(total);
+
+return {planKey,plan,selected,socials,totalButtons,included,extraButtons,extraCost,socialCost,googleCost,formRequested,total};
+}
+
+planInputs.forEach(input=>input.addEventListener("change",calculate));
+buttonChecks.forEach(input=>input.addEventListener("change",renderButtonFields));
+socialChecks.forEach(input=>input.addEventListener("change",calculate));
+googleService.addEventListener("change",calculate);
+formSelect.addEventListener("change",calculate);
+
+function validPhone(value){
+const digits=value.replace(/\D/g,"");
+return digits.length>=10&&digits.length<=15;
+}
+
+function validUrl(value){
+try{
+const url=new URL(value);
+return ["https:","http:"].includes(url.protocol);
+}catch(error){return false;}
+}
+
+function validateData(data){
+const nombre=$("nombre").value.trim();
+const empresa=$("empresa").value.trim();
+const contacto=$("contacto").value.trim();
+
+if(!nombre||!empresa){
+alert("Por favor, completa tu nombre y el nombre de tu negocio.");
+return false;
+}
+
+if(!validPhone(contacto)){
+alert("Revisa tu número de WhatsApp.");
+$("contacto").focus();
+return false;
+}
+
+for(const name of data.selected){
+const value=(buttonValues[name]||"").trim();
+if(!value)continue;
+
+if(["WhatsApp","Llamadas"].includes(name)&&!validPhone(value)){
+alert("Revisa el número de "+name+".");
+return false;
+}
+
+if(name==="Correo electrónico"){
+const emailPattern=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+if(!emailPattern.test(value)){
+alert("Revisa el correo electrónico.");
+return false;
+}
+}
+
+if(BUTTON_INFO[name].type==="url"&&!validUrl(value)){
+alert("Revisa el enlace de "+name+". Incluye https://");
+return false;
+}
+}
+
+for(let i=0;i<customButtons.length;i++){
+const item=customButtons[i];
+if(item.url.trim()&&!validUrl(item.url.trim())){
+alert("Revisa el enlace personalizado "+(i+1)+".");
+return false;
+}
+}
+return true;
+}
+
+nexForm.addEventListener("submit",function(event){
+event.preventDefault();
+if(!this.reportValidity())return;
+const data=calculate();
+if(!validateData(data))return;
+
+const nombre=$("nombre").value.trim();
+const empresa=$("empresa").value.trim();
+const puesto=$("puesto").value.trim();
+const contacto=$("contacto").value.trim();
+const comentarios=$("comentarios").value.trim();
+const formDetails=$("formDetails").value.trim();
+
+const lines=[
+"Hola, quiero crear mi NexID Business.",
+"",
+"PAQUETE SELECCIONADO",
+data.plan.nombre,
+"Precio: "+money(data.plan.precio)+" MXN",
+"",
+"DATOS DEL CLIENTE",
+"Nombre: "+nombre,
+"Empresa: "+empresa,
+"Puesto: "+(puesto||"No indicado"),
+"WhatsApp: "+contacto,
+"",
+"BOTONES DIGITALES"
+];
+
+if(data.totalButtons===0){
+lines.push("Botones pendientes de definir.");
+}
+
+data.selected.forEach(name=>{
+const value=(buttonValues[name]||"").trim();
+lines.push(name+": "+(value||"PENDIENTE"));
+});
+
+customButtons.forEach((item,index)=>{
+lines.push("Personalizado "+(index+1)+": "+(item.name.trim()||"Nombre pendiente")+" | "+(item.url.trim()||"Enlace pendiente"));
+});
+
+lines.push("","SERVICIOS ADICIONALES","Creación y configuración de redes:");
+
+if(data.socials.length>0){
+data.socials.forEach(name=>{
+lines.push("- "+name+": "+money(CONFIG.precioRedSocial)+" MXN");
+});
+}else{
+lines.push("No solicitado.");
+}
+
+lines.push("Perfil de Empresa en Google: "+(googleService.checked?"Sí — "+money(CONFIG.precioGoogle)+" MXN":"No solicitado"));
+
+if(data.formRequested){
+const formName=formSelect.value==="basic"?"Formulario de contacto":"Formulario personalizado";
+lines.push("Formulario: "+formName+" — A cotizar","Detalles: "+(formDetails||"Por definir"));
+}else{
+lines.push("Formulario: No solicitado.");
+}
+
+lines.push(
+"",
+"RESUMEN DE INVERSIÓN",
+"Paquete: "+money(data.plan.precio),
+"Botones seleccionados: "+data.totalButtons,
+"Botones incluidos utilizados: "+data.included,
+"Botones adicionales: "+data.extraButtons,
+"Costo de botones adicionales: "+money(data.extraCost),
+"Configuración de redes: "+money(data.socialCost),
+"Perfil de Empresa en Google: "+money(data.googleCost),
+"",
+(data.formRequested?"SUBTOTAL ESTIMADO: ":"*TOTAL ESTIMADO: ")+money(data.total)+" MXN"
 );
 
-formSelect.addEventListener("change",() => {
+if(data.formRequested){
+lines.push("Formulario pendiente de cotización.");
+}
 
-  formDetailsBox.hidden =
-    formSelect.value === "0";
+lines.push("","Renovación anual: "+money(CONFIG.renovacionAnual)+" MXN (no incluida en este total).");
 
-  calculate();
+if(comentarios){
+lines.push("","COMENTARIOS ADICIONALES",comentarios);
+}
 
+lines.push("","Me gustaría conocer los siguientes pasos para contratar.");
+
+const message=lines.join("\n");
+const url="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent(message);
+window.location.href=url;
+});
+
+async function copyText(value){
+if(navigator.clipboard&&window.isSecureContext){
+try{
+await navigator.clipboard.writeText(value);
+return true;
+}catch(error){}
+}
+
+const input=document.createElement("textarea");
+input.value=value;
+input.setAttribute("readonly","");
+input.style.position="fixed";
+input.style.top="0";
+input.style.left="0";
+input.style.opacity="0";
+document.body.appendChild(input);
+input.select();
+input.setSelectionRange(0,input.value.length);
+let copied=false;
+
+try{
+copied=document.execCommand("copy");
+}catch(error){
+copied=false;
+}finally{
+input.remove();
+}
+return copied;
+}
+
+$("copyClabe").addEventListener("click",async()=>{
+const success=await copyText(CONFIG.clabe);
+if(success){
+$("copyStatus").textContent="CLABE copiada. Verifica los datos antes de transferir.";
+$("copyClabe").innerHTML='<i class="fa-solid fa-check"></i> CLABE copiada';
+}else{
+$("copyStatus").textContent="No se pudo copiar automáticamente. Mantén presionada la CLABE para copiarla.";
+}
 });
 
 renderButtonFields();
 renderCustomFields();
-
-/* VALIDACIÓN DE ENLACES */
-
-function validateData(data) {
-
-  for(const name of data.selected) {
-
-    const value =
-      (buttonValues[name] || "").trim();
-
-    if(!value) continue;
-
-    if(["WhatsApp","Llamar"].includes(name)) {
-
-      const digits = value.replace(/\D/g,"");
-
-      if(digits.length < 10 || digits.length > 15) {
-        alert("Revisa el número de " + name + ".");
-        return false;
-      }
-    }
-
-    if(name === "Correo") {
-
-      const emailPattern =
-        /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-      if(!emailPattern.test(value)) {
-        alert("Revisa el correo electrónico.");
-        return false;
-      }
-    }
-
-    if(BUTTON_INFO[name].type === "url") {
-
-      try {
-
-        const url = new URL(value);
-
-        if(
-          !["http:","https:"].includes(url.protocol)
-        ) {
-          throw new Error("Protocolo no válido");
-        }
-
-      } catch(error) {
-
-        alert(
-          "Revisa el enlace de " +
-          name +
-          ". Incluye https://"
-        );
-
-        return false;
-      }
-    }
-  }
-
-  for(let i=0;i<data.customCount;i++) {
-
-    const item =
-      customValues[i] || {name:"",url:""};
-
-    const urlText = item.url.trim();
-
-    if(urlText) {
-
-      try {
-
-        const url = new URL(urlText);
-
-        if(
-          !["http:","https:"].includes(url.protocol)
-        ) {
-          throw new Error("Protocolo no válido");
-        }
-
-      } catch(error) {
-
-        alert(
-          "Revisa el enlace personalizado " +
-          (i+1) +
-          "."
-        );
-
-        return false;
-      }
-    }
-  }
-
-  return true;
-}
-
-/* ENVÍO DE SOLICITUD POR WHATSAPP */
-
-document.getElementById("nexForm")
-  .addEventListener("submit",function(event) {
-
-    event.preventDefault();
-
-    if(!this.reportValidity()) return;
-
-    const data = calculate();
-
-    if(!validateData(data)) return;
-
-    const nombre =
-      document.getElementById("nombre")
-        .value.trim();
-
-    const empresa =
-      document.getElementById("empresa")
-        .value.trim();
-
-    const puesto =
-      document.getElementById("puesto")
-        .value.trim();
-
-    const contacto =
-      document.getElementById("contacto")
-        .value.trim();
-
-    const formText =
-      formSelect.options[
-        formSelect.selectedIndex
-      ].text;
-
-    const formDetails =
-      document.getElementById("formDetails")
-        .value.trim();
-
-    const lines = [
-      "Hola, quiero solicitar mi NexID Business.",
-      "",
-      "DATOS DEL CLIENTE",
-      "Nombre: " + nombre,
-      "Empresa: " + empresa,
-      "Puesto: " + (puesto || "No indicado"),
-      "WhatsApp: " + contacto,
-      "",
-      "BOTONES Y DATOS"
-    ];
-
-    if(data.selected.length === 0) {
-      lines.push(
-        "Sin botones predeterminados."
-      );
-    }
-
-    data.selected.forEach(name => {
-
-      const value =
-        (buttonValues[name] || "").trim();
-
-      lines.push(
-        name + ": " + (value || "PENDIENTE")
-      );
-
-    });
-
-    for(let i=0;i<data.customCount;i++) {
-
-      const item =
-        customValues[i] || {name:"",url:""};
-
-      lines.push(
-        "Personalizado " + (i+1) + ": " +
-        (item.name.trim() || "Nombre pendiente") +
-        " | " +
-        (item.url.trim() || "Enlace pendiente")
-      );
-
-    }
-
-    lines.push(
-      "",
-      "FORMULARIO",
-      formText
-    );
-
-    if(data.formCost > 0) {
-      lines.push(
-        "Detalles: " +
-        (formDetails || "Por definir")
-      );
-    }
-
-    lines.push(
-      "",
-      "COTIZACIÓN ESTIMADA",
-      "Paquete base: $750 MXN",
-      "Botones totales: " + data.totalButtons,
-      "Botones adicionales cobrables: " +
-        data.paidButtons,
-      "Costo de botones: " +
-        money(data.extraCost),
-      "Costo de formulario: " +
-        money(data.formCost),
-      "TOTAL: " +
-        money(data.total) +
-        " MXN",
-      "",
-      "Incluye 2 años de servicio digital.",
-      "Renovación posterior: $249 MXN anuales.",
-      "",
-      "Me gustaría conocer los siguientes pasos."
-    );
-
-    const message = lines.join("\n");
-
-    const url =
-      "https://wa.me/" +
-      CONFIG.whatsapp +
-      "?text=" +
-      encodeURIComponent(message);
-
-    window.location.href = url;
-
-  });
-
-/* COPIAR CLABE DE NEXID BUSINESS */
-
-const copyButton =
-  document.getElementById("copyClabe");
-
-const copyStatus =
-  document.getElementById("copyStatus");
-
-copyButton.addEventListener("click",async () => {
-
-  try {
-
-    if(
-      navigator.clipboard &&
-      window.isSecureContext
-    ) {
-
-      await navigator.clipboard.writeText(
-        CONFIG.clabe
-      );
-
-    } else {
-
-      const input =
-        document.createElement("textarea");
-
-      input.value = CONFIG.clabe;
-      input.setAttribute("readonly","");
-
-      input.style.position = "fixed";
-      input.style.opacity = "0";
-
-      document.body.appendChild(input);
-
-      input.select();
-      input.setSelectionRange(
-        0,
-        input.value.length
-      );
-
-      const ok =
-        document.execCommand("copy");
-
-      input.remove();
-
-      if(!ok) {
-        throw new Error("No se pudo copiar");
-      }
-
-    }
-
-    copyStatus.textContent =
-      "CLABE copiada. Verifica los datos antes de transferir.";
-
-    copyButton.textContent =
-      "CLABE copiada ✓";
-
-  } catch(error) {
-
-    copyStatus.textContent =
-      "No se pudo copiar automáticamente. Mantén presionada la CLABE para copiarla.";
-
-    copyButton.textContent =
-      "Copiar CLABE";
-
-  }
-
-});
-
+calculate();
 </script>
-
 </body>
 </html>
