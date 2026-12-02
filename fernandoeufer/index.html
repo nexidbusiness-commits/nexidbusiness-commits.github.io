@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#131d26">
-<meta name="description" content="Fernando Díaz De León, asesor inmobiliario de Ventas EUFER y socio AMPI. Atención inmobiliaria personalizada.">
+<meta name="description" content="Ing. Fernando Díaz De León, asesor inmobiliario de Ventas EUFER y asociado AMPI. Atención inmobiliaria personalizada.">
 
-<title>Fernando Díaz De León | Ventas EUFER</title>
+<title>Ing. Fernando Díaz De León | Ventas EUFER</title>
 
-<link rel="icon" href="logo-eufer.jpeg">
+<link rel="icon" type="image/png" href="logo-eufer.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -152,7 +152,7 @@ button:focus-visible{
   background:var(--green-light);
 }
 
-/* LOGOTIPO SIN RECUADRO */
+/* LOGOTIPO PNG TRANSPARENTE */
 
 .logo-wrap{
   width:100%;
@@ -166,11 +166,15 @@ button:focus-visible{
 }
 
 .logo-wrap img{
+  display:block;
   width:100%;
   height:auto;
   max-height:185px;
   object-fit:contain;
+  background:transparent;
+  border:none;
   border-radius:0;
+  box-shadow:none;
 }
 
 .eyebrow{
@@ -503,7 +507,7 @@ button:focus-visible{
 }
 
 /* =========================
-   AFILIACIÓN AMPI
+   ASOCIADO AMPI
 ========================== */
 
 .ampi-section{
@@ -882,6 +886,7 @@ button:focus-visible{
 }
 
 @media(prefers-reduced-motion:reduce){
+
   html{
     scroll-behavior:auto;
   }
@@ -890,6 +895,7 @@ button:focus-visible{
     animation:none!important;
     transition:none!important;
   }
+
 }
 
 </style>
@@ -914,7 +920,7 @@ button:focus-visible{
     <div class="logo-wrap">
 
       <img
-        src="logo-eufer.jpeg"
+        src="logo-eufer.png"
         alt="Ventas EUFER"
         fetchpriority="high">
 
@@ -925,7 +931,7 @@ button:focus-visible{
     </div>
 
     <h1>
-      Fernando Díaz De León
+      Ing. Fernando Díaz De León
     </h1>
 
     <div class="role">
@@ -936,7 +942,7 @@ button:focus-visible{
 
       <i class="fa-solid fa-handshake"></i>
 
-      Socio AMPI
+      Asociado AMPI
 
     </a>
 
@@ -1109,7 +1115,7 @@ button:focus-visible{
   </a>
 
 
-  <!-- PÁGINA WEB DESTACADA -->
+  <!-- PÁGINA WEB -->
 
   <a
     href="http://ventaseufer.com/"
@@ -1183,7 +1189,7 @@ button:focus-visible{
 
 
 <!-- =========================
-     AFILIACIÓN AMPI
+     ASOCIADO AMPI
 ========================== -->
 
 <section class="ampi-section" id="ampi">
@@ -1191,7 +1197,7 @@ button:focus-visible{
   <div class="section-heading">
 
     <div class="section-label">
-      Afiliación profesional
+      Asociado AMPI
     </div>
 
     <h2>
@@ -1219,7 +1225,7 @@ button:focus-visible{
     <div class="ampi-info">
 
       <h3>
-        Socio AMPI
+        Asociado AMPI
       </h3>
 
       <p>
@@ -1235,7 +1241,7 @@ button:focus-visible{
 
         <i class="fa-solid fa-handshake"></i>
 
-        Afiliación profesional
+        Asociado AMPI
 
       </span>
 
@@ -1281,7 +1287,7 @@ button:focus-visible{
         </div>
 
         <div class="detail-value">
-          Fernando Díaz De León
+          Ing. Fernando Díaz De León
         </div>
 
       </div>
@@ -1463,9 +1469,9 @@ shareButton.addEventListener("click",async()=>{
 
   const shareData = {
 
-    title:"Fernando Díaz De León | Ventas EUFER",
+    title:"Ing. Fernando Díaz De León | Ventas EUFER",
 
-    text:"Asesor Inmobiliario de Ventas EUFER y socio AMPI.",
+    text:"Asesor Inmobiliario de Ventas EUFER y asociado AMPI.",
 
     url:profileURL
 
