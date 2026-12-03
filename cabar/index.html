@@ -1,1 +1,1794 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b150e">
+<meta name="description" content="CABĀR Monterrey. Bar móvil de mixología, cócteles, carajillos y talleres privados para eventos.">
+<title>CABĀR | Mixología & Experiencias</title>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+:root{
+--forest:#0b150e;
+--green:#172d1d;
+--olive:#40563a;
+--gold:#d0b28a;
+--cream:#f5f3e9;
+--muted:#b1bdad;
+--line:rgba(208,178,138,.20);
+}
+
+html{
+scroll-behavior:smooth;
+scroll-padding-top:25px;
+}
+
+body{
+background:#080f0a;
+color:var(--cream);
+font-family:'DM Sans',Arial,sans-serif;
+line-height:1.6;
+}
+
+main{
+width:100%;
+max-width:640px;
+margin:auto;
+background:var(--forest);
+overflow:hidden;
+}
+
+a{
+color:inherit;
+text-decoration:none;
+}
+
+button,input,select,textarea{
+font:inherit;
+}
+
+button{
+cursor:pointer;
+}
+
+img{
+display:block;
+max-width:100%;
+}
+
+h1,h2,h3{
+font-family:'Playfair Display',Georgia,serif;
+font-weight:500;
+}
+
+.eyebrow{
+font-size:10px;
+font-weight:700;
+letter-spacing:3px;
+text-transform:uppercase;
+color:var(--gold);
+}
+
+.section-title{
+font-size:34px;
+line-height:1.2;
+margin:12px 0 15px;
+}
+
+.section-description{
+font-size:14px;
+color:var(--muted);
+line-height:1.8;
+}
+
+.gold-line{
+width:45px;
+height:1px;
+background:var(--gold);
+margin:22px auto;
+}
+
+/* =========================
+   ENCABEZADO
+========================= */
+
+.header{
+padding:22px 24px 18px;
+background:#101e13;
+text-align:center;
+border-bottom:1px solid var(--line);
+}
+
+.header-logo{
+width:240px;
+max-width:80%;
+height:auto;
+max-height:125px;
+object-fit:contain;
+margin:0 auto 15px;
+}
+
+.header-caption{
+font-size:9px;
+letter-spacing:3px;
+color:var(--gold);
+text-transform:uppercase;
+}
+
+.nav{
+display:flex;
+justify-content:center;
+gap:23px;
+padding:15px 12px;
+background:#0d190f;
+border-bottom:1px solid var(--line);
+}
+
+.nav a{
+font-size:11px;
+font-weight:600;
+color:var(--muted);
+}
+
+/* =========================
+   PORTADA FOTOGRAFICA
+========================= */
+
+.hero{
+position:relative;
+min-height:480px;
+display:flex;
+align-items:flex-end;
+overflow:hidden;
+background:#172d1d;
+}
+
+.hero-photo{
+position:absolute;
+inset:0;
+width:100%;
+height:100%;
+object-fit:cover;
+object-position:center;
+}
+
+.hero-overlay{
+position:absolute;
+inset:0;
+background:linear-gradient(
+180deg,
+rgba(8,15,10,.08) 0%,
+rgba(8,15,10,.12) 25%,
+rgba(8,15,10,.70) 65%,
+#0b150e 100%
+);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+width:100%;
+padding:70px 27px 35px;
+}
+
+.location-tag{
+display:inline-flex;
+align-items:center;
+gap:8px;
+font-size:10px;
+letter-spacing:1.5px;
+text-transform:uppercase;
+color:var(--gold);
+margin-bottom:16px;
+}
+
+.hero h1{
+font-size:43px;
+line-height:1.08;
+margin-bottom:17px;
+}
+
+.hero h1 em{
+font-weight:400;
+color:var(--gold);
+}
+
+.hero p{
+font-size:14px;
+color:#d2d9cf;
+max-width:440px;
+line-height:1.8;
+}
+
+.primary-button{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:12px;
+width:100%;
+min-height:60px;
+padding:17px 20px;
+border:none;
+border-radius:7px;
+background:linear-gradient(120deg,#dec7a8,#c6a67b);
+color:#101b12;
+font-size:14px;
+font-weight:700;
+transition:transform .2s;
+}
+
+.primary-button:active{
+transform:scale(.98);
+}
+
+.hero .primary-button{
+margin-top:27px;
+}
+
+.primary-button i{
+font-size:21px;
+}
+
+.primary-button .arrow{
+font-size:15px;
+margin-left:auto;
+}
+
+/* =========================
+   REDES Y CONTACTO
+========================= */
+
+.social-section{
+padding:0 24px 35px;
+}
+
+.social-grid{
+display:grid;
+grid-template-columns:repeat(4,minmax(0,1fr));
+gap:9px;
+}
+
+.social{
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+gap:9px;
+min-height:86px;
+border:1px solid var(--line);
+border-radius:9px;
+background:linear-gradient(145deg,#1c3020,#111e14);
+}
+
+.social i{
+font-size:23px;
+color:var(--gold);
+}
+
+.social span{
+font-size:10px;
+color:var(--cream);
+font-weight:500;
+}
+
+.social:active{
+transform:scale(.96);
+}
+
+/* =========================
+   EXPERIENCIAS
+========================= */
+
+.services{
+padding:40px 24px 45px;
+border-top:1px solid var(--line);
+background:radial-gradient(
+ellipse at top right,
+#203823 0%,
+#0b150e 60%
+);
+}
+
+.section-heading{
+text-align:center;
+margin-bottom:30px;
+}
+
+.service-card{
+border:1px solid var(--line);
+border-radius:14px;
+overflow:hidden;
+background:#142519;
+margin-bottom:22px;
+}
+
+.service-image{
+position:relative;
+height:270px;
+overflow:hidden;
+background:#203823;
+}
+
+.service-image img{
+width:100%;
+height:100%;
+object-fit:cover;
+object-position:center;
+}
+
+.service-image::after{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(
+transparent 55%,
+rgba(11,21,14,.65)
+);
+pointer-events:none;
+}
+
+.service-number{
+position:absolute;
+z-index:2;
+top:15px;
+left:15px;
+padding:7px 12px;
+background:rgba(11,21,14,.8);
+border:1px solid var(--line);
+color:var(--gold);
+font-size:10px;
+letter-spacing:2px;
+border-radius:4px;
+}
+
+.service-content{
+padding:25px 22px 27px;
+}
+
+.service-content h3{
+font-size:28px;
+line-height:1.2;
+margin:9px 0 12px;
+}
+
+.service-content p{
+color:var(--muted);
+font-size:13px;
+line-height:1.8;
+}
+
+.service-link{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:10px;
+margin-top:22px;
+padding-top:17px;
+border-top:1px solid var(--line);
+font-size:12px;
+font-weight:700;
+color:var(--gold);
+}
+
+/* =========================
+   GALERIA
+========================= */
+
+.gallery-section{
+padding:42px 0 45px;
+background:#142519;
+border-top:1px solid var(--line);
+border-bottom:1px solid var(--line);
+}
+
+.gallery-section .section-heading{
+padding:0 24px;
+}
+
+.gallery{
+display:flex;
+gap:13px;
+padding:0 24px 15px;
+overflow-x:auto;
+scroll-snap-type:x mandatory;
+scrollbar-width:thin;
+scrollbar-color:#66765d #142519;
+}
+
+.gallery-item{
+flex:0 0 75%;
+height:330px;
+position:relative;
+overflow:hidden;
+border-radius:10px;
+scroll-snap-align:center;
+background:#203823;
+}
+
+.gallery-item img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.gallery-item::after{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(
+transparent 65%,
+rgba(0,0,0,.7)
+);
+pointer-events:none;
+}
+
+.gallery-caption{
+position:absolute;
+z-index:2;
+bottom:17px;
+left:17px;
+color:white;
+font-size:12px;
+letter-spacing:1px;
+}
+
+.gallery-controls{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:15px;
+margin-top:18px;
+}
+
+.gallery-controls button{
+width:40px;
+height:40px;
+border:1px solid var(--line);
+border-radius:50%;
+background:transparent;
+color:var(--gold);
+}
+
+.gallery-controls span{
+font-size:10px;
+color:var(--muted);
+letter-spacing:1px;
+}
+
+/* =========================
+   IDENTIDAD CORPORATIVA
+========================= */
+
+.brand-story{
+padding:50px 28px;
+text-align:center;
+background:radial-gradient(
+ellipse at center,
+#203823,
+#0b150e 75%
+);
+}
+
+.brand-story img{
+width:145px;
+height:auto;
+margin:0 auto 24px;
+border-radius:8px;
+}
+
+.brand-story h2{
+font-size:34px;
+line-height:1.2;
+margin:15px 0;
+}
+
+.brand-story p{
+font-size:14px;
+color:var(--muted);
+line-height:1.9;
+}
+
+/* =========================
+   FORMULARIO PERSONALIZADO
+========================= */
+
+.quote-section{
+padding:45px 24px;
+background:linear-gradient(
+145deg,#203823,#142519
+);
+border-top:1px solid var(--line);
+}
+
+.quote-form{
+display:flex;
+flex-direction:column;
+gap:18px;
+margin-top:28px;
+}
+
+.field{
+display:flex;
+flex-direction:column;
+gap:8px;
+min-width:0;
+}
+
+.field label{
+font-size:12px;
+font-weight:600;
+color:var(--cream);
+}
+
+.field input,
+.field select,
+.field textarea{
+width:100%;
+min-width:0;
+min-height:52px;
+padding:13px 14px;
+border:1px solid rgba(208,178,138,.27);
+border-radius:7px;
+background:#0d1b11;
+color:var(--cream);
+outline:none;
+font-size:16px;
+color-scheme:dark;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus{
+border-color:var(--gold);
+}
+
+.field input::placeholder,
+.field textarea::placeholder{
+color:#82907f;
+font-size:13px;
+}
+
+.field select{
+font-size:14px;
+}
+
+.field textarea{
+min-height:100px;
+resize:vertical;
+}
+
+.form-row{
+display:grid;
+grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+gap:12px;
+}
+
+.date-option{
+display:flex;
+align-items:center;
+gap:7px;
+font-size:11px;
+color:var(--muted);
+}
+
+.date-option input{
+accent-color:var(--gold);
+}
+
+.form-note{
+font-size:11px;
+text-align:center;
+color:var(--muted);
+line-height:1.7;
+}
+
+.quote-form .primary-button{
+margin-top:5px;
+}
+
+/* =========================
+   CONTACTO FINAL
+========================= */
+
+.contact{
+padding:43px 24px;
+text-align:center;
+}
+
+.contact h2{
+font-size:30px;
+margin:12px 0;
+}
+
+.contact p{
+font-size:13px;
+color:var(--muted);
+margin-bottom:23px;
+}
+
+.contact-links{
+display:flex;
+flex-direction:column;
+gap:11px;
+}
+
+.outline-button{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+width:100%;
+min-height:52px;
+padding:14px;
+border:1px solid var(--line);
+border-radius:7px;
+background:transparent;
+color:var(--gold);
+font-size:13px;
+font-weight:600;
+}
+
+/* =========================
+   FIRMA MAESTRA NEXID
+========================= */
+
+.nexid-brand{
+position:relative;
+overflow:hidden;
+padding:53px 25px 31px;
+background:#03182b;
+text-align:center;
+}
+
+.nexid-brand::before{
+content:"";
+position:absolute;
+width:280px;
+height:280px;
+border:1px solid rgba(40,167,237,.11);
+border-radius:50%;
+top:-180px;
+left:50%;
+transform:translateX(-50%);
+}
+
+.nexid-brand::after{
+content:"";
+position:absolute;
+width:190px;
+height:190px;
+border:1px solid rgba(255,255,255,.055);
+transform:rotate(45deg);
+right:-130px;
+bottom:-125px;
+}
+
+.nexid-lines{
+position:absolute;
+inset:0;
+opacity:.07;
+background-image:linear-gradient(
+90deg,
+transparent 49%,
+#48b4ef 50%,
+transparent 51%
+);
+background-size:33px 100%;
+pointer-events:none;
+}
+
+.nexid-watermark{
+position:absolute;
+width:430px;
+max-width:none;
+left:50%;
+top:50%;
+transform:translate(-50%,-50%);
+opacity:.035;
+filter:grayscale(1);
+pointer-events:none;
+}
+
+.nexid-link{
+position:relative;
+z-index:3;
+display:block;
+}
+
+.powered{
+position:relative;
+z-index:3;
+display:block;
+width:285px;
+max-width:88%;
+height:auto;
+margin:0 auto;
+border-radius:10px;
+box-shadow:0 12px 35px rgba(0,0,0,.22);
+}
+
+.created{
+position:relative;
+z-index:3;
+margin-top:17px;
+color:rgba(255,255,255,.42);
+font-size:9px;
+font-weight:600;
+letter-spacing:1.8px;
+text-transform:uppercase;
+}
+
+.create-nexid{
+position:relative;
+z-index:3;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+margin-top:22px;
+padding:13px 25px;
+border:1px solid rgba(215,179,108,.65);
+border-radius:7px;
+color:#d7b36c;
+font-size:10px;
+font-weight:700;
+letter-spacing:1.6px;
+}
+
+@media(max-width:380px){
+.hero h1{
+font-size:36px;
+}
+.hero{
+min-height:430px;
+}
+.section-title{
+font-size:30px;
+}
+.services,
+.quote-section{
+padding-left:17px;
+padding-right:17px;
+}
+.social-section{
+padding-left:17px;
+padding-right:17px;
+}
+.service-image{
+height:235px;
+}
+.gallery-item{
+height:280px;
+}
+.nav{
+gap:17px;
+}
+}
+
+@media(prefers-reduced-motion:reduce){
+html{
+scroll-behavior:auto;
+}
+*{
+transition:none!important;
+}
+}
+</style>
+</head>
+
+<body>
+
+<main>
+
+<!-- ENCABEZADO -->
+
+<header class="header">
+
+<img
+src="portada.png"
+class="header-logo"
+alt="CABĀR Mixología">
+
+<div class="header-caption">
+Mixología &amp; experiencias
+</div>
+
+</header>
+
+<nav class="nav" aria-label="Navegación principal">
+
+<a href="#experiencias">Experiencias</a>
+<a href="#galeria">Galería</a>
+<a href="#cotizar">Cotizar</a>
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+
+<!-- PORTADA -->
+
+<section class="hero">
+
+<img
+src="cocteles.webp"
+class="hero-photo"
+alt="Cócteles preparados por CABĀR"
+fetchpriority="high">
+
+<div class="hero-overlay"></div>
+
+<div class="hero-content">
+
+<div class="location-tag">
+<i class="fa-solid fa-location-dot"></i>
+Monterrey, Nuevo León
+</div>
+
+<h1>
+Más que cócteles,<br>
+<em>creamos experiencias.</em>
+</h1>
+
+<p>
+Mixología, sabores y momentos especiales.
+Llevamos la experiencia CABĀR a tus eventos.
+</p>
+
+<a href="#cotizar" class="primary-button">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+Cotiza tu evento
+
+<i class="fa-solid fa-arrow-right arrow"></i>
+
+</a>
+
+</div>
+
+</section>
+
+
+<!-- REDES SOCIALES -->
+
+<section class="social-section">
+
+<div class="social-grid">
+
+<a
+class="social"
+href="https://www.instagram.com/cabarmx/"
+target="_blank"
+rel="noopener">
+
+<i class="fa-brands fa-instagram"></i>
+<span>Instagram</span>
+
+</a>
+
+<a
+class="social"
+href="https://www.facebook.com/share/1GU31K2388/?mibextid=wwXIfr"
+target="_blank"
+rel="noopener">
+
+<i class="fa-brands fa-facebook-f"></i>
+<span>Facebook</span>
+
+</a>
+
+<a
+class="social"
+href="https://www.tiktok.com/@cabarmx?_r=1&amp;_t=ZS-9BsMSJ7KefM"
+target="_blank"
+rel="noopener">
+
+<i class="fa-brands fa-tiktok"></i>
+<span>TikTok</span>
+
+</a>
+
+<a
+class="social"
+href="https://maps.apple/p/mkUIh64x~PW9jG"
+target="_blank"
+rel="noopener">
+
+<i class="fa-solid fa-location-dot"></i>
+<span>Ubicación</span>
+
+</a>
+
+</div>
+
+</section>
+
+
+<!-- SERVICIOS -->
+
+<section class="services" id="experiencias">
+
+<div class="section-heading">
+
+<div class="eyebrow">
+The CABĀR Experience
+</div>
+
+<h2 class="section-title">
+Nuestras experiencias
+</h2>
+
+<p class="section-description">
+Cada ocasión merece una experiencia diferente.
+Descubre lo que podemos crear para tu evento.
+</p>
+
+</div>
+
+
+<!-- BAR MOVIL -->
+
+<article class="service-card">
+
+<div class="service-image">
+
+<img
+src="foto-evento.webp"
+alt="Barra móvil de CABĀR"
+loading="lazy">
+
+<span class="service-number">
+01 / EVENTOS
+</span>
+
+</div>
+
+<div class="service-content">
+
+<div class="eyebrow">
+Mobile Bar
+</div>
+
+<h3>
+Bar móvil de mixología
+</h3>
+
+<p>
+Llevamos nuestra barra de mixología a tu celebración,
+con cócteles preparados al momento y una experiencia
+pensada para compartir con tus invitados.
+</p>
+
+<a
+href="#cotizar"
+class="service-link"
+data-service="Bar móvil de mixología">
+
+Cotizar mi evento
+<i class="fa-solid fa-arrow-right"></i>
+
+</a>
+
+</div>
+
+</article>
+
+
+<!-- TALLERES -->
+
+<article class="service-card">
+
+<div class="service-image">
+
+<img
+src="Talleres%20.webp"
+onerror="this.onerror=null;this.src='Talleres.webp';"
+alt="Taller privado de mixología CABĀR"
+loading="lazy">
+
+<span class="service-number">
+02 / TALLERES
+</span>
+
+</div>
+
+<div class="service-content">
+
+<div class="eyebrow">
+Mixology Workshop
+</div>
+
+<h3>
+Talleres de mixología
+</h3>
+
+<p>
+Descubre el arte detrás de cada cóctel.
+Una experiencia privada para aprender,
+convivir y crear momentos especiales.
+</p>
+
+<a
+href="#cotizar"
+class="service-link"
+data-service="Taller privado de mixología">
+
+Consultar disponibilidad
+<i class="fa-solid fa-arrow-right"></i>
+
+</a>
+
+</div>
+
+</article>
+
+
+<!-- COCTELES -->
+
+<article class="service-card">
+
+<div class="service-image">
+
+<img
+src="Bebidas%20.webp"
+onerror="this.onerror=null;this.src='Bebidas.webp';"
+alt="Cócteles preparados al momento"
+loading="lazy">
+
+<span class="service-number">
+03 / MIXOLOGÍA
+</span>
+
+</div>
+
+<div class="service-content">
+
+<div class="eyebrow">
+Cocktail Experience
+</div>
+
+<h3>
+Cócteles preparados al momento
+</h3>
+
+<p>
+Combinaciones de sabores, ingredientes y detalles
+que hacen de cada bebida una experiencia especial.
+</p>
+
+<a
+href="#cotizar"
+class="service-link"
+data-service="Cócteles para eventos">
+
+Conocer opciones
+<i class="fa-solid fa-arrow-right"></i>
+
+</a>
+
+</div>
+
+</article>
+
+
+<!-- CARAJILLOS -->
+
+<article class="service-card">
+
+<div class="service-image">
+
+<img
+src="Carajillo%20.webp"
+onerror="this.onerror=null;this.src='Carajillo.webp';"
+alt="Carajillo de CABĀR"
+loading="lazy">
+
+<span class="service-number">
+04 / CARAJILLOS
+</span>
+
+</div>
+
+<div class="service-content">
+
+<div class="eyebrow">
+Carajillo Experience
+</div>
+
+<h3>
+Carajillos
+</h3>
+
+<p>
+Una combinación de sabor, carácter y presentación.
+El complemento ideal para una ocasión especial.
+</p>
+
+<a
+href="#cotizar"
+class="service-link"
+data-service="Carajillos para eventos">
+
+Solicitar información
+<i class="fa-solid fa-arrow-right"></i>
+
+</a>
+
+</div>
+
+</article>
+
+</section>
+
+
+<!-- GALERIA -->
+
+<section class="gallery-section" id="galeria">
+
+<div class="section-heading">
+
+<div class="eyebrow">
+Made to be remembered
+</div>
+
+<h2 class="section-title">
+Momentos CABĀR
+</h2>
+
+<p class="section-description">
+Experiencias reales. Detalles que hacen la diferencia.
+</p>
+
+</div>
+
+<div class="gallery" id="gallery" tabindex="0" aria-label="Galería de experiencias CABĀR">
+
+<div class="gallery-item">
+
+<img
+src="Experiencias.webp"
+alt="Montaje de una experiencia CABĀR"
+loading="lazy">
+
+<div class="gallery-caption">
+Cada detalle cuenta
+</div>
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="cocteles.webp"
+alt="Cócteles CABĀR"
+loading="lazy">
+
+<div class="gallery-caption">
+Momentos para compartir
+</div>
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="Talleres%20.webp"
+onerror="this.onerror=null;this.src='Talleres.webp';"
+alt="Taller de mixología"
+loading="lazy">
+
+<div class="gallery-caption">
+Experiencias privadas
+</div>
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="Bebidas%20.webp"
+onerror="this.onerror=null;this.src='Bebidas.webp';"
+alt="Selección de bebidas CABĀR"
+loading="lazy">
+
+<div class="gallery-caption">
+Mixología al momento
+</div>
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="foto-evento.webp"
+alt="Bar móvil para eventos"
+loading="lazy">
+
+<div class="gallery-caption">
+CABĀR en tu evento
+</div>
+
+</div>
+
+<div class="gallery-item">
+
+<img
+src="Carajillo%20.webp"
+onerror="this.onerror=null;this.src='Carajillo.webp';"
+alt="Carajillo CABĀR"
+loading="lazy">
+
+<div class="gallery-caption">
+Sabores que se disfrutan
+</div>
+
+</div>
+
+</div>
+
+<div class="gallery-controls">
+
+<button type="button" onclick="moveGallery(-1)" aria-label="Fotografía anterior">
+<i class="fa-solid fa-chevron-left"></i>
+</button>
+
+<span>DESLIZA PARA EXPLORAR</span>
+
+<button type="button" onclick="moveGallery(1)" aria-label="Fotografía siguiente">
+<i class="fa-solid fa-chevron-right"></i>
+</button>
+
+</div>
+
+</section>
+
+
+<!-- IDENTIDAD DE MARCA -->
+
+<section class="brand-story">
+
+<img
+src="logo-cabar.jpeg"
+alt="Logotipo oficial CABĀR"
+loading="lazy">
+
+<div class="eyebrow">
+The art of mixology
+</div>
+
+<h2>
+Los mejores momentos<br>
+se comparten.
+</h2>
+
+<div class="gold-line"></div>
+
+<p>
+En CABĀR combinamos la mixología con el gusto
+por crear experiencias especiales. Desde una reunión
+privada hasta una gran celebración, queremos formar
+parte de esos momentos que vale la pena recordar.
+</p>
+
+</section>
+
+
+<!-- FORMULARIO INTELIGENTE -->
+
+<section class="quote-section" id="cotizar">
+
+<div class="section-heading">
+
+<div class="eyebrow">
+Let's make it special
+</div>
+
+<h2 class="section-title">
+Planeemos tu próximo evento
+</h2>
+
+<p class="section-description">
+Cuéntanos un poco sobre tu celebración
+y recibe una cotización personalizada.
+</p>
+
+</div>
+
+<form class="quote-form" id="quoteForm">
+
+<div class="field">
+
+<label for="nombre">
+Nombre completo *
+</label>
+
+<input
+type="text"
+id="nombre"
+autocomplete="name"
+placeholder="Escribe tu nombre"
+maxlength="100"
+required>
+
+</div>
+
+<div class="field">
+
+<label for="evento">
+Tipo de evento *
+</label>
+
+<select id="evento" required>
+
+<option value="" disabled selected>
+Selecciona una opción
+</option>
+
+<option>Boda</option>
+<option>Cumpleaños</option>
+<option>Evento empresarial</option>
+<option>Evento privado</option>
+<option>Graduación</option>
+<option>Despedida de soltera</option>
+<option>Aniversario</option>
+<option>Reunión social</option>
+<option>Otro</option>
+
+</select>
+
+</div>
+
+<div class="form-row">
+
+<div class="field">
+
+<label for="fecha">
+Fecha del evento *
+</label>
+
+<input type="date" id="fecha" required>
+
+</div>
+
+<div class="field">
+
+<label for="invitados">
+Invitados *
+</label>
+
+<input
+type="number"
+id="invitados"
+inputmode="numeric"
+min="1"
+max="100000"
+placeholder="Ej. 100"
+required>
+
+</div>
+
+</div>
+
+<label class="date-option">
+
+<input type="checkbox" id="fechaPendiente">
+
+Todavía no tengo una fecha definida
+
+</label>
+
+<div class="field">
+
+<label for="servicio">
+Servicio de interés *
+</label>
+
+<select id="servicio" required>
+
+<option value="" disabled selected>
+Selecciona el servicio
+</option>
+
+<option>Bar móvil de mixología</option>
+<option>Taller privado de mixología</option>
+<option>Cócteles para eventos</option>
+<option>Carajillos para eventos</option>
+<option>Combinación de servicios</option>
+<option>Necesito asesoría</option>
+
+</select>
+
+</div>
+
+<div class="field">
+
+<label for="ubicacion">
+Ubicación del evento
+</label>
+
+<input
+type="text"
+id="ubicacion"
+placeholder="Municipio, salón o domicilio"
+maxlength="200">
+
+</div>
+
+<div class="field">
+
+<label for="duracion">
+Duración aproximada
+</label>
+
+<select id="duracion">
+
+<option value="">
+Por definir
+</option>
+
+<option>2 horas</option>
+<option>3 horas</option>
+<option>4 horas</option>
+<option>5 horas</option>
+<option>Más de 5 horas</option>
+<option>Necesito asesoría</option>
+
+</select>
+
+</div>
+
+<div class="field">
+
+<label for="comentarios">
+Comentarios adicionales
+</label>
+
+<textarea
+id="comentarios"
+maxlength="600"
+placeholder="Cuéntanos más sobre tu evento, preferencias o necesidades especiales."></textarea>
+
+</div>
+
+<button type="submit" class="primary-button">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+Solicitar cotización
+
+<i class="fa-solid fa-arrow-right arrow"></i>
+
+</button>
+
+<p class="form-note">
+
+Tu solicitud se preparará automáticamente en WhatsApp
+para que puedas enviarla directamente a nuestro equipo.
+
+<br>
+
+Sin compromiso de contratación.
+
+</p>
+
+</form>
+
+</section>
+
+
+<!-- CONTACTO -->
+
+<section class="contact" id="contacto">
+
+<div class="eyebrow">
+Get in touch
+</div>
+
+<h2>
+Hagamos algo especial.
+</h2>
+
+<p>
+Estamos listos para conocer tu próximo evento.
+</p>
+
+<div class="contact-links">
+
+<a
+href="https://wa.me/528130727429"
+class="primary-button"
+target="_blank"
+rel="noopener">
+
+<i class="fa-brands fa-whatsapp"></i>
+
+Hablar con CABĀR
+
+</a>
+
+<a
+href="https://www.instagram.com/cabarmx/"
+class="outline-button"
+target="_blank"
+rel="noopener">
+
+<i class="fa-brands fa-instagram"></i>
+
+Síguenos en Instagram
+
+</a>
+
+<button
+type="button"
+class="outline-button"
+onclick="shareProfile()">
+
+<i class="fa-solid fa-share-nodes"></i>
+
+Compartir CABĀR
+
+</button>
+
+</div>
+
+</section>
+
+
+<!-- FIRMA OFICIAL NEXID -->
+
+<footer class="nexid-brand">
+
+<div class="nexid-lines"></div>
+
+<img
+src="powered-by-nexid.jpeg"
+class="nexid-watermark"
+alt=""
+aria-hidden="true"
+loading="lazy">
+
+<a
+class="nexid-link"
+href="https://nexidbusiness-commits.github.io/nexid/"
+target="_blank"
+rel="noopener">
+
+<img
+src="powered-by-nexid.jpeg"
+class="powered"
+alt="Powered by NexID"
+loading="lazy">
+
+</a>
+
+<p class="created">
+Experiencia digital creada con NexID
+</p>
+
+<a
+href="https://nexidbusiness-commits.github.io/nexid/"
+class="create-nexid"
+target="_blank"
+rel="noopener">
+
+CREA TU NEXID
+
+<i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+</a>
+
+</footer>
+
+</main>
+
+
+<script>
+
+/* CONFIGURACION */
+
+const WHATSAPP = "528130727429";
+
+const PROFILE_URL =
+"https://nexidbusiness-commits.github.io/cabar/";
+
+
+/* GALERIA DESLIZABLE */
+
+function moveGallery(direction){
+
+const gallery = document.getElementById("gallery");
+
+const item = gallery.querySelector(".gallery-item");
+
+const distance = item.offsetWidth + 13;
+
+gallery.scrollBy({
+left:direction * distance,
+behavior:"smooth"
+});
+
+}
+
+
+/* SELECCION AUTOMATICA DE SERVICIO */
+
+document.querySelectorAll("[data-service]").forEach(link=>{
+
+link.addEventListener("click",function(){
+
+document.getElementById("servicio").value =
+this.dataset.service;
+
+});
+
+});
+
+
+/* CONFIGURACION DE FECHA */
+
+const dateInput = document.getElementById("fecha");
+
+const today = new Date();
+
+const localDate =
+today.getFullYear() + "-" +
+String(today.getMonth()+1).padStart(2,"0") + "-" +
+String(today.getDate()).padStart(2,"0");
+
+dateInput.min = localDate;
+
+document.getElementById("fechaPendiente")
+.addEventListener("change",function(){
+
+dateInput.disabled = this.checked;
+
+dateInput.required = !this.checked;
+
+if(this.checked){
+dateInput.value = "";
+}
+
+});
+
+
+/* FORMULARIO INTELIGENTE */
+
+document.getElementById("quoteForm")
+.addEventListener("submit",function(event){
+
+event.preventDefault();
+
+if(!this.reportValidity()){
+return;
+}
+
+const nombre =
+document.getElementById("nombre").value.trim();
+
+const evento =
+document.getElementById("evento").value;
+
+const fecha =
+document.getElementById("fecha").value;
+
+const invitados =
+document.getElementById("invitados").value;
+
+const servicio =
+document.getElementById("servicio").value;
+
+const ubicacion =
+document.getElementById("ubicacion").value.trim();
+
+const duracion =
+document.getElementById("duracion").value;
+
+const comentarios =
+document.getElementById("comentarios").value.trim();
+
+if(!nombre){
+alert("Por favor, escribe tu nombre.");
+return;
+}
+
+let fechaTexto = "Por definir";
+
+if(fecha){
+
+const partes = fecha.split("-");
+
+fechaTexto =
+partes[2] + "/" +
+partes[1] + "/" +
+partes[0];
+
+}
+
+const mensaje = [
+"Hola CABĀR, me gustaría solicitar una cotización.",
+"",
+"SOLICITUD DE COTIZACIÓN",
+"",
+"Nombre: " + nombre,
+"Tipo de evento: " + evento,
+"Fecha: " + fechaTexto,
+"Número de invitados: " + invitados,
+"Servicio: " + servicio,
+"Ubicación: " + (ubicacion || "Por definir"),
+"Duración: " + (duracion || "Por definir"),
+"Comentarios: " + (comentarios || "Sin comentarios"),
+"",
+"Quedo pendiente de su información.",
+"",
+"Solicitud generada desde NexID."
+].join("\n");
+
+const url =
+"https://wa.me/" +
+WHATSAPP +
+"?text=" +
+encodeURIComponent(mensaje);
+
+window.location.href = url;
+
+});
+
+
+/* COMPARTIR PERFIL */
+
+async function shareProfile(){
+
+if(navigator.share){
+
+try{
+
+await navigator.share({
+title:"CABĀR | Mixología & Experiencias",
+text:"Descubre las experiencias de mixología CABĀR en Monterrey.",
+url:PROFILE_URL
+});
+
+return;
+
+}catch(error){
+
+if(error.name==="AbortError"){
+return;
+}
+
+}
+
+}
+
+try{
+
+await navigator.clipboard.writeText(PROFILE_URL);
+
+alert("Enlace de CABĀR copiado.");
+
+}catch(error){
+
+window.prompt(
+"Copia el enlace de CABĀR:",
+PROFILE_URL
+);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>
