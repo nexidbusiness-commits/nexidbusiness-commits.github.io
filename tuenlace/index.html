@@ -1,245 +1,90 @@
 <!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#00518b">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="#00518b" name="theme-color"/>
 <title>Tu Enlace Hipotecario | NexID</title>
-<meta name="description" content="Asesoría hipotecaria, requisitos y formulario de admisión de Tu Enlace Hipotecario.">
+<meta content="Asesoría hipotecaria, requisitos y formulario de admisión de Tu Enlace Hipotecario." name="description"/>
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#e9f1f8;color:#123c60;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
-button,input,select,textarea{font:inherit}
-.page{max-width:520px;margin:auto;min-height:100vh;background:white;box-shadow:0 0 35px #143b5b18}
-.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 95% 10%,#4ca8df55,transparent 35%),linear-gradient(140deg,#052f55,#00518b 65%,#267cb4);padding:34px 25px 62px;color:white}
-.hero:after{content:"";position:absolute;right:-130px;top:105px;width:245px;height:245px;transform:rotate(45deg);border:1px solid #ffffff44}
-.logo-card{position:relative;z-index:1;background:white;border-radius:16px;max-width:290px;padding:18px;box-shadow:0 15px 35px #001a3550;margin-bottom:43px}
-.logo-card img{width:100%;height:auto;display:block}
-.eyebrow{display:inline-block;font-size:10px;letter-spacing:1.6px;font-weight:800;text-transform:uppercase;border:1px solid #ffffff55;padding:8px 12px;border-radius:30px}
-.hero h1{font-size:37px;line-height:1.05;letter-spacing:-1px;margin:18px 0 12px}
-.hero p{line-height:1.6;color:#e0edf9;max-width:350px;margin:0}
-.accent{width:62px;height:4px;background:#56c5ee;border-radius:10px;margin-top:24px}
-.actions{position:relative;z-index:2;margin-top:-28px;padding:0 21px 28px}
-.main-btn{display:flex;align-items:center;gap:14px;background:white;width:100%;border:1px solid #d9eaf4;border-radius:18px;padding:18px;text-decoration:none;color:#073f6d;box-shadow:0 15px 35px #083d6d24;cursor:pointer;text-align:left;margin-bottom:12px}
-.main-btn .bubble{width:47px;height:47px;border-radius:13px;background:#07588c;color:white;display:grid;place-items:center;font-size:24px;flex-shrink:0}
-.main-btn small{display:block;text-transform:uppercase;color:#6e879b;letter-spacing:1px;font-size:10px;margin-bottom:4px}
-.main-btn strong{font-size:16px}
-.main-btn .arrow{margin-left:auto;font-size:23px;color:#1e9bd0}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
-.action{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;min-height:103px;border:1px solid #dce8f0;border-radius:17px;background:#f3f8fc;padding:16px;color:#06436d;text-decoration:none;font-weight:750;font-size:14px;cursor:pointer;text-align:left}
-.action .symbol{width:38px;height:38px;border-radius:11px;background:white;display:grid;place-items:center;font-size:20px}
-.action.featured{background:linear-gradient(140deg,#1677b7,#064775);color:white;border:0}
-.action.featured .symbol{background:#ffffff2b}
-.panel{display:none;margin:15px 21px 25px;padding:23px 19px;border-radius:20px;background:#f1f9fd;border:1px solid #cde5f3}
-.panel.open{display:block}
-.panel h2{font-size:23px;margin:0 0 9px;color:#06446f}
-.panel p{font-size:13px;line-height:1.6;color:#57748a}
-.panel h3{font-size:16px;color:#07527f;margin:24px 0 12px;padding-bottom:8px;border-bottom:1px solid #cfe1ec}
-.field{margin:12px 0}
-.field label{display:block;font-size:12px;font-weight:750;color:#164768;margin-bottom:6px}
-.field input,.field select,.field textarea{width:100%;padding:11px;border:1px solid #cbdfea;border-radius:10px;background:white;color:#143e5b;font-size:14px}
-.field textarea{min-height:80px;resize:vertical}
-.fields2{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
-.wide{grid-column:1/-1}
-.panel-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}
-.btn{border:0;background:#07588c;color:white;padding:13px 15px;border-radius:11px;font-size:13px;font-weight:800;cursor:pointer}
-.btn.secondary{background:white;color:#07588c;border:1px solid #bcd8e8}
-.notice{font-size:11px!important;color:#687f91!important}
-.section{margin:18px 21px 0;padding:37px 24px;border-radius:22px;background:linear-gradient(145deg,#06416c,#126b9d);color:white}
-.section small{color:#74d9f4;text-transform:uppercase;font-weight:800;letter-spacing:2px}
-.section h2{font-size:28px;line-height:1.15;margin:13px 0 17px}
-.section p{font-size:14px;line-height:1.75;color:#d7e8f2}
-.services{margin:23px 21px;padding:28px 23px;border:1px solid #d2e6f2;border-radius:22px;background:#f0f8fd}
-.services h2{font-size:26px;color:#06436e;margin:0 0 15px}
-.services ul{list-style:none;padding:0;margin:0}
-.services li{border-bottom:1px solid #d7e6ef;padding:13px 0;font-size:14px;font-weight:650}
-.services li:before{content:'●';color:#32a5d2;margin-right:12px}
-.services li:last-child{border:0}
-.checklist{list-style:none;padding:0;margin:12px 0}
-.checklist li{padding:12px 0;border-bottom:1px solid #d7e7f1;line-height:1.45;font-size:14px}
-.checklist label{display:flex;align-items:flex-start;gap:10px;cursor:pointer}
-.checklist input{width:18px;height:18px;accent-color:#0874b5;flex-shrink:0}
-.nexid-brand{position:relative;overflow:hidden;padding:53px 25px 31px;background:#03182b;text-align:center}
-.nexid-lines{position:absolute;inset:0;opacity:.14;background:linear-gradient(120deg,transparent 30%,rgba(255,179,70,.45) 30.5%,transparent 31%),linear-gradient(60deg,transparent 64%,rgba(0,164,255,.45) 64.5%,transparent 65%);background-size:90px 90px}
-.nexid-watermark{position:absolute;width:470px;max-width:none;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-4deg);opacity:.045;pointer-events:none}
-.powered{position:relative;z-index:3;display:block;width:285px;max-width:88%;margin:0 auto;border-radius:10px;box-shadow:0 12px 35px #0006}
-.created{position:relative;z-index:3;margin-top:17px;color:#ffffff6b;font-size:9px;font-weight:600;letter-spacing:1.8px;text-transform:uppercase}
-@media(max-width:360px){.hero h1{font-size:32px}.fields2{grid-template-columns:1fr}}
-@media print{
-body{background:white}
-.page{box-shadow:none;max-width:none}
-.hero,.actions,.section,.services,.nexid-brand,.requirements,.panel-actions,.no-print{display:none!important}
-.panel{display:none!important}
-#admissionPanel{display:block!important;border:0;margin:0;padding:0;background:white}
-#admissionPanel h2{font-size:20px}
-.field{break-inside:avoid}
-.field input,.field textarea,.field select{border:0;border-bottom:1px solid #777;border-radius:0;padding:6px 0}
-.fields2{grid-template-columns:1fr 1fr}
-h3{break-after:avoid}
-#admissionPanel .notice{display:none}
-}
-</style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#e9f1f8;color:#123c60;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}button,input,select,textarea{font:inherit}.page{max-width:520px;margin:auto;min-height:100vh;background:white;box-shadow:0 0 35px #143b5b18}.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 95% 10%,#4ca8df55,transparent 35%),linear-gradient(140deg,#052f55,#00518b 65%,#267cb4);padding:34px 25px 62px;color:white}.hero:after{content:"";position:absolute;right:-130px;top:105px;width:245px;height:245px;transform:rotate(45deg);border:1px solid #ffffff44}.logo-card{position:relative;z-index:1;background:white;border-radius:16px;max-width:290px;padding:18px;box-shadow:0 15px 35px #001a3550;margin-bottom:43px}.logo-card img{width:100%;height:auto;display:block}.eyebrow{display:inline-block;font-size:10px;letter-spacing:1.6px;font-weight:800;text-transform:uppercase;border:1px solid #ffffff55;padding:8px 12px;border-radius:30px}.hero h1{font-size:37px;line-height:1.05;letter-spacing:-1px;margin:18px 0 12px}.hero p{line-height:1.6;color:#e0edf9;max-width:350px;margin:0}.accent{width:62px;height:4px;background:#56c5ee;border-radius:10px;margin-top:24px}.actions{position:relative;z-index:2;margin-top:-28px;padding:0 21px 28px}.main-btn{display:flex;align-items:center;gap:14px;background:white;width:100%;border:1px solid #d9eaf4;border-radius:18px;padding:18px;text-decoration:none;color:#073f6d;box-shadow:0 15px 35px #083d6d24;cursor:pointer;text-align:left;margin-bottom:12px}.main-btn .bubble{width:47px;height:47px;border-radius:13px;background:#07588c;color:white;display:grid;place-items:center;font-size:24px;flex-shrink:0}.main-btn small{display:block;text-transform:uppercase;color:#6e879b;letter-spacing:1px;font-size:10px;margin-bottom:4px}.main-btn strong{font-size:16px}.main-btn .arrow{margin-left:auto;font-size:23px;color:#1e9bd0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.action{display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;min-height:103px;border:1px solid #dce8f0;border-radius:17px;background:#f3f8fc;padding:16px;color:#06436d;text-decoration:none;font-weight:750;font-size:14px;cursor:pointer;text-align:left}.action .symbol{width:38px;height:38px;border-radius:11px;background:white;display:grid;place-items:center;font-size:20px}.action.featured{background:linear-gradient(140deg,#1677b7,#064775);color:white;border:0}.action.featured .symbol{background:#ffffff2b}.panel{display:none;margin:15px 21px 25px;padding:23px 19px;border-radius:20px;background:#f1f9fd;border:1px solid #cde5f3}.panel.open{display:block}.panel h2{font-size:23px;margin:0 0 9px;color:#06446f}.panel p{font-size:13px;line-height:1.6;color:#57748a}.panel h3{font-size:16px;color:#07527f;margin:24px 0 12px;padding-bottom:8px;border-bottom:1px solid #cfe1ec}.field{margin:12px 0}.field label{display:block;font-size:12px;font-weight:750;color:#164768;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;padding:11px;border:1px solid #cbdfea;border-radius:10px;background:white;color:#143e5b;font-size:14px}.field textarea{min-height:80px;resize:vertical}.fields2{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.wide{grid-column:1/-1}.panel-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.btn{border:0;background:#07588c;color:white;padding:13px 15px;border-radius:11px;font-size:13px;font-weight:800;cursor:pointer}.btn.secondary{background:white;color:#07588c;border:1px solid #bcd8e8}.notice{font-size:11px!important;color:#687f91!important}.section{margin:18px 21px 0;padding:37px 24px;border-radius:22px;background:linear-gradient(145deg,#06416c,#126b9d);color:white}.section small{color:#74d9f4;text-transform:uppercase;font-weight:800;letter-spacing:2px}.section h2{font-size:28px;line-height:1.15;margin:13px 0 17px}.section p{font-size:14px;line-height:1.75;color:#d7e8f2}.services{margin:23px 21px;padding:28px 23px;border:1px solid #d2e6f2;border-radius:22px;background:#f0f8fd}.services h2{font-size:26px;color:#06436e;margin:0 0 15px}.services ul{list-style:none;padding:0;margin:0}.services li{border-bottom:1px solid #d7e6ef;padding:13px 0;font-size:14px;font-weight:650}.services li:before{content:'●';color:#32a5d2;margin-right:12px}.services li:last-child{border:0}.checklist{list-style:none;padding:0;margin:12px 0}.checklist li{padding:12px 0;border-bottom:1px solid #d7e7f1;line-height:1.45;font-size:14px}.checklist label{display:flex;align-items:flex-start;gap:10px;cursor:pointer}.checklist input{width:18px;height:18px;accent-color:#0874b5;flex-shrink:0}.nexid-brand{position:relative;overflow:hidden;padding:53px 25px 31px;background:#03182b;text-align:center}.nexid-lines{position:absolute;inset:0;opacity:.14;background:linear-gradient(120deg,transparent 30%,rgba(255,179,70,.45) 30.5%,transparent 31%),linear-gradient(60deg,transparent 64%,rgba(0,164,255,.45) 64.5%,transparent 65%);background-size:90px 90px}.nexid-watermark{position:absolute;width:470px;max-width:none;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-4deg);opacity:.045;pointer-events:none}.powered{position:relative;z-index:3;display:block;width:285px;max-width:88%;margin:0 auto;border-radius:10px;box-shadow:0 12px 35px #0006}.created{position:relative;z-index:3;margin-top:17px;color:#ffffff6b;font-size:9px;font-weight:600;letter-spacing:1.8px;text-transform:uppercase}@media(max-width:360px){.hero h1{font-size:32px}.fields2{grid-template-columns:1fr}}@media print{body{background:white}.page{box-shadow:none;max-width:none}.hero,.actions,.section,.services,.nexid-brand,.requirements,.panel-actions,.no-print{display:none!important}.panel{display:none!important}#admissionPanel{display:block!important;border:0;margin:0;padding:0;background:white}#admissionPanel h2{font-size:20px}.field{break-inside:avoid}.field input,.field textarea,.field select{border:0;border-bottom:1px solid #777;border-radius:0;padding:6px 0}.fields2{grid-template-columns:1fr 1fr}h3{break-after:avoid}#admissionPanel .notice{display:none}}
+body{background:#eaf1f6}.page{max-width:1240px}.hero{background:linear-gradient(90deg,rgba(9,36,61,.98),rgba(9,36,61,.78) 55%,rgba(9,36,61,.28)),url(adquisicion.webp) center/cover;padding:42px 7% 72px}.hero:after{display:none}.logo-card{margin-bottom:24px}.hero h1{font-size:clamp(32px,5vw,54px)}.actions,.panel,.services,.section,.visuals,.share{margin-left:clamp(16px,4vw,48px);margin-right:clamp(16px,4vw,48px)}.actions{padding-left:0;padding-right:0}.visuals{display:grid;gap:18px;margin-top:24px}.visuals article{overflow:hidden;border:1px solid #d2e6f2;border-radius:20px;background:#f2f6fa}.visuals img{display:block;width:100%;height:230px;object-fit:cover}.visuals article div{padding:20px}.visuals h2{margin:0;color:#09243d}.visuals p{line-height:1.5}.share{padding:20px 0}.create-nexid{position:relative;display:inline-block;color:#e8c88c;border:1px solid #e8c88c;border-radius:9px;padding:12px 20px;text-decoration:none;font-size:12px;margin-top:12px}.field[hidden]{display:none}.field{min-width:0}.field input,.field select{min-width:0;font-size:16px}.symbol svg,.bubble svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}#printSheet{display:none}@media(min-width:760px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.visuals{grid-template-columns:1fr 1fr}.hero{min-height:420px}.fields2{gap:0 22px}.services ul{columns:2}.panel{padding:32px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}@page{size:letter;margin:13mm}@media print{.page> *:not(#printSheet){display:none!important}#printSheet{display:block!important;color:#172d40;font:10pt Arial,sans-serif}.print-head{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid #287daa;padding-bottom:12px;margin-bottom:14px}.print-head img{width:190px;height:auto}.print-head div{text-align:right}.print-head h1{font-size:17pt;margin:0 0 5px}.print-group{margin:0 0 12px}.print-group h2{font-size:11pt;color:#07518b;border-bottom:1px solid #287daa;padding:5px 0;margin:0 0 5px;break-after:avoid}.print-grid{display:grid;grid-template-columns:1fr 1fr;gap:5px 14px}.print-cell{border-bottom:1px solid #b5c4ce;padding:4px 0;break-inside:avoid;overflow-wrap:anywhere;white-space:pre-wrap}.print-cell b{display:block;font-size:8pt;color:#526777;margin-bottom:3px}.print-cell.wide{grid-column:1/-1}.print-foot{border-top:1px solid #287daa;font-size:8pt;margin-top:12px;padding-top:7px}}</style>
+<meta content="Tu Enlace Hipotecario" property="og:title"/><meta content="Asesoría y financiamiento hipotecario" property="og:description"/><meta content="https://nexidbusiness-commits.github.io/tuenlace/logo-tuenlace-nuevo.webp" property="og:image"/><meta content="https://nexidbusiness-commits.github.io/tuenlace/" property="og:url"/>
 </head>
 <body>
 <main class="page">
-<section class="hero">
-<div class="logo-card"><img src="logo-tuenlace.jpeg" alt="Logotipo oficial Tu Enlace Hipotecario"></div>
-<span class="eyebrow">Asesoría y financiamiento</span>
-<h1>TU ENLACE<br>HIPOTECARIO</h1>
-<p>Soluciones de financiamiento y acompañamiento para construir tu patrimonio.</p>
-<div class="accent"></div>
-</section>
+<section class="hero"><div class="logo-card"><img alt="Logotipo oficial Tu Enlace Hipotecario" src="logo-tuenlace-nuevo.webp"/></div><span class="eyebrow">Asesoría y financiamiento</span><h1>TU ENLACE<br/>HIPOTECARIO</h1><p>Soluciones de financiamiento y acompañamiento para construir tu patrimonio.</p><div class="accent"></div></section>
 <section class="actions">
-<button class="main-btn" type="button" data-panel="admissionPanel" aria-expanded="false">
-<span class="bubble">▤</span>
-<span><small>Formulario institucional</small><strong>Información para admisión</strong></span>
-<span class="arrow">→</span>
-</button>
+<button aria-expanded="false" class="main-btn" data-panel="admissionPanel" type="button"><span class="bubble"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 4h16v16H4z M8 9h8 M8 13h8 M8 17h5"></path></svg></span><span><small>Formulario institucional</small><strong>Información para admisión</strong></span><span class="arrow">→</span></button>
 <div class="grid">
-<a class="action featured" href="https://wa.me/524442660744" target="_blank" rel="noopener"><span class="symbol">✆</span>WhatsApp</a>
-<a class="action" href="tel:+524442660744"><span class="symbol">☎️</span>Llamar</a>
-<a class="action" href="mailto:carlos@tuenlacehipotecario.com"><span class="symbol">✉️</span>Correo</a>
-<a class="action" href="https://www.instagram.com/tuenlacehipotecario?xtok=MXNtNnVnNmF0aXozZA==" target="_blank" rel="noopener"><span class="symbol">◎</span>Instagram</a>
-<a class="action" href="https://www.facebook.com/share/1BuKDMq2PJ/?mibextid=wwXIfr" target="_blank" rel="noopener"><span class="symbol">f</span>Facebook</a>
-<a class="action" href="#services"><span class="symbol">⌂</span>Nuestros créditos</a>
-<button class="action" type="button" data-panel="salaryPanel" aria-expanded="false"><span class="symbol">✓</span>Requisitos asalariados</button>
-<button class="action" type="button" data-panel="independentPanel" aria-expanded="false"><span class="symbol">✓</span>Requisitos independientes</button>
+<a class="action featured" href="https://wa.me/524442660744" rel="noopener" target="_blank"><span class="symbol"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M21 11a9 9 0 0 1-13 8l-5 2 2-5a9 9 0 1 1 16-5 M9 8l2 3-1 1 3 3 2-1 2 2"></path></svg></span>WhatsApp</a>
+<a class="action" href="tel:+524442660744"><span class="symbol"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4c-9 3-19-7-16-16z"></path></svg></span>Llamar</a>
+<a class="action" href="mailto:carlos@tuenlacehipotecario.com"><span class="symbol"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 5h18v14H3z M3 5l9 8 9-8"></path></svg></span>Correo</a>
+<a class="action" href="https://www.instagram.com/tuenlacehipotecario?xtok=MXNtNnVnNmF0aXozZA==" rel="noopener" target="_blank"><span class="symbol"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4 M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0 M17 7h.1"></path></svg></span>Instagram</a>
+<a class="action" href="https://www.facebook.com/share/1BuKDMq2PJ/?mibextid=wwXIfr" rel="noopener" target="_blank"><span class="symbol"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M14 21v-9h3l1-4h-4V6q0-2 4-2V1q-8-1-8 5v2H7v4h3v9"></path></svg></span>Facebook</a>
+<a class="action" href="#services"><span class="symbol"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 11l9-8 9 8 M5 10v11h14V10 M10 21v-7h4v7"></path></svg></span>Nuestros créditos</a>
+<button aria-expanded="false" class="action" data-panel="salaryPanel" type="button"><span class="symbol"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 12l5 5L20 6"></path></svg></span>Requisitos asalariados</button>
+<button aria-expanded="false" class="action" data-panel="independentPanel" type="button"><span class="symbol"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 12l5 5L20 6"></path></svg></span>Requisitos independientes</button>
 </div>
 </section>
-<section class="panel requirements" id="salaryPanel">
-<h2>Requisitos para asalariados</h2>
-<p>Ingresos por nómina. Marca los documentos que ya tienes preparados.</p>
-<ul class="checklist">
-<li><label><input type="checkbox"> INE o pasaporte vigente</label></li>
-<li><label><input type="checkbox"> Comprobante de domicilio (no mayor a 3 meses)</label></li>
-<li><label><input type="checkbox"> Acta de nacimiento y matrimonio</label></li>
-<li><label><input type="checkbox"> Últimos 3 meses de recibos de nómina timbrados</label></li>
-<li><label><input type="checkbox"> Últimos 3 meses de estados de cuenta</label></li>
-<li><label><input type="checkbox"> Constancia de situación fiscal reciente</label></li>
-</ul>
-<p class="notice">Lista orientativa; los requisitos definitivos pueden variar según la institución y el tipo de crédito.</p>
-</section>
-<section class="panel requirements" id="independentPanel">
-<h2>Requisitos para independientes</h2>
-<p>Marca los documentos que ya tienes preparados.</p>
-<ul class="checklist">
-<li><label><input type="checkbox"> INE o pasaporte vigente</label></li>
-<li><label><input type="checkbox"> Comprobante de domicilio (no mayor a 3 meses)</label></li>
-<li><label><input type="checkbox"> Acta de nacimiento y matrimonio</label></li>
-<li><label><input type="checkbox"> Últimos 6 meses de estados de cuenta</label></li>
-<li><label><input type="checkbox"> Constancia de situación fiscal reciente</label></li>
-<li><label><input type="checkbox"> Si es persona moral, agregar acta constitutiva</label></li>
-</ul>
-<p class="notice">Lista orientativa; los requisitos definitivos pueden variar según la institución y el tipo de crédito.</p>
-</section>
-<section class="panel" id="admissionPanel">
-<h2>Información para admisión</h2>
-<p>Completa el formulario y utiliza “Guardar / imprimir PDF” para generar tu documento. Los datos no se envían ni se almacenan en un servidor mediante esta página.</p>
-<form id="admissionForm" autocomplete="off">
-<h3>Información del crédito</h3>
-<div class="fields2">
-<div class="field"><label>Monto de crédito</label><input name="Monto de crédito" inputmode="decimal"></div>
-<div class="field"><label>Valor vivienda</label><input name="Valor vivienda" inputmode="decimal"></div>
+<section class="panel requirements" id="salaryPanel"><h2>Requisitos para asalariados</h2><p>Ingresos por nómina. Marca los documentos que ya tienes preparados.</p><ul class="checklist">
+<li><label><input type="checkbox"/> INE o pasaporte vigente</label></li>
+<li><label><input type="checkbox"/> Comprobante de domicilio (no mayor a 3 meses)</label></li>
+<li><label><input type="checkbox"/> Acta de nacimiento y matrimonio</label></li>
+<li><label><input type="checkbox"/> Últimos 3 meses de recibos de nómina timbrados</label></li>
+<li><label><input type="checkbox"/> Últimos 3 meses de estados de cuenta</label></li>
+<li><label><input type="checkbox"/> Constancia de situación fiscal reciente</label></li>
+</ul><p class="notice">Lista orientativa; los requisitos definitivos pueden variar según la institución y el tipo de crédito.</p></section>
+<section class="panel requirements" id="independentPanel"><h2>Requisitos para independientes</h2><p>Marca los documentos que ya tienes preparados.</p><ul class="checklist">
+<li><label><input type="checkbox"/> INE o pasaporte vigente</label></li>
+<li><label><input type="checkbox"/> Comprobante de domicilio (no mayor a 3 meses)</label></li>
+<li><label><input type="checkbox"/> Acta de nacimiento y matrimonio</label></li>
+<li><label><input type="checkbox"/> Últimos 6 meses de estados de cuenta</label></li>
+<li><label><input type="checkbox"/> Constancia de situación fiscal reciente</label></li>
+<li><label><input type="checkbox"/> Si es persona moral, agregar acta constitutiva</label></li>
+</ul><p class="notice">Lista orientativa; los requisitos definitivos pueden variar según la institución y el tipo de crédito.</p></section>
+<section class="panel" id="admissionPanel"><h2>Información para admisión</h2><p>Completa el formulario y utiliza “Guardar / imprimir PDF” para generar tu documento. Los datos permanecen en este navegador mientras lo completas; esta página no los envía ni los almacena en un servidor.</p>
+<form autocomplete="off" id="admissionForm">
+<h3>Información del crédito</h3><div class="fields2">
+<div class="field"><label for="creditAmount">Monto de crédito</label><input id="creditAmount" inputmode="decimal" name="Monto de crédito"/></div>
+<div class="field"><label for="homeValue">Valor vivienda</label><input id="homeValue" inputmode="decimal" name="Valor vivienda"/></div></div>
+<h3>Datos personales</h3><div class="fields2">
+<div class="field wide"><label>Nombre completo</label><input name="Nombre completo"/></div>
+<div class="field"><label>Fecha de nacimiento</label><input name="Fecha de nacimiento" type="date"/></div>
+<div class="field"><label>Lugar de nacimiento</label><input name="Lugar de nacimiento"/></div>
+<div class="field"><label>RFC</label><input name="RFC"/></div><div class="field"><label>NSS</label><input name="NSS"/></div>
+<div class="field wide"><label>CURP</label><input name="CURP"/></div>
+<div class="field"><label>Escolaridad</label><input name="Escolaridad"/></div><div class="field"><label>Estado civil</label><select id="civil" name="Estado civil"><option value="">Seleccionar</option><option>Soltero(a)</option><option>Casado(a)</option><option>Unión libre</option><option>Divorciado(a)</option><option>Viudo(a)</option><option>Otro</option></select></div>
+<div class="field wide" hidden="" id="regimenField"><label for="regimen">Régimen matrimonial</label><select disabled="" id="regimen" name="Régimen matrimonial"><option value="">Seleccionar</option><option>Sociedad conyugal (bienes mancomunados)</option><option>Separación de bienes</option><option>Otro régimen</option><option>No lo sé</option></select></div><div class="field"><label>Estatura</label><input name="Estatura"/></div><div class="field"><label>Peso</label><input name="Peso"/></div>
 </div>
-<h3>Datos personales</h3>
-<div class="fields2">
-<div class="field wide"><label>Nombre completo</label><input name="Nombre completo"></div>
-<div class="field"><label>Fecha de nacimiento</label><input type="date" name="Fecha de nacimiento"></div>
-<div class="field"><label>Lugar de nacimiento</label><input name="Lugar de nacimiento"></div>
-<div class="field"><label>RFC</label><input name="RFC"></div>
-<div class="field"><label>NSS</label><input name="NSS"></div>
-<div class="field wide"><label>CURP</label><input name="CURP"></div>
-<div class="field"><label>Escolaridad</label><input name="Escolaridad"></div>
-<div class="field"><label>Estado civil</label><input name="Estado civil"></div>
-<div class="field"><label>Estatura</label><input name="Estatura"></div>
-<div class="field"><label>Peso</label><input name="Peso"></div>
-</div>
-<h3>Cónyuge (si aplica)</h3>
-<div class="fields2">
-<div class="field wide"><label>Nombre completo</label><input name="Cónyuge nombre completo"></div>
-<div class="field"><label>Fecha de nacimiento</label><input type="date" name="Cónyuge fecha de nacimiento"></div>
-<div class="field"><label>RFC</label><input name="Cónyuge RFC"></div>
-<div class="field"><label>CURP</label><input name="Cónyuge CURP"></div>
-<div class="field"><label>Lugar de nacimiento</label><input name="Cónyuge lugar de nacimiento"></div>
-<div class="field wide"><label>Ocupación</label><input name="Cónyuge ocupación"></div>
-</div>
-<h3>Domicilio</h3>
-<div class="fields2">
-<div class="field wide"><label>Calle</label><input name="Calle"></div>
-<div class="field"><label>Número</label><input name="Número"></div>
-<div class="field"><label>Código postal</label><input name="Código postal"></div>
-<div class="field"><label>Antigüedad en domicilio</label><input name="Antigüedad en domicilio"></div>
-<div class="field"><label>Colonia</label><input name="Colonia"></div>
-<div class="field wide"><label>Población</label><input name="Población"></div>
-<div class="field"><label>Celular</label><input type="tel" name="Celular"></div>
-<div class="field"><label>Correo</label><input type="email" name="Correo"></div>
-</div>
-<h3>Datos laborales</h3>
-<div class="fields2">
-<div class="field"><label>Empresa</label><input name="Empresa"></div>
-<div class="field"><label>Giro</label><input name="Giro"></div>
-<div class="field"><label>Teléfono</label><input type="tel" name="Teléfono laboral"></div>
-<div class="field"><label>Domicilio</label><input name="Domicilio laboral"></div>
-<div class="field"><label>Ingreso</label><input name="Ingreso laboral" inputmode="decimal"></div>
-<div class="field"><label>Departamento</label><input name="Departamento"></div>
-<div class="field wide"><label>Puesto</label><input name="Puesto"></div>
-<div class="field wide"><label>Descripción de funciones</label><textarea name="Descripción de funciones"></textarea></div>
-</div>
-<h3>Referencias personales</h3>
-<p class="notice">Proporciona estos datos únicamente con conocimiento de las personas referidas.</p>
-<div class="fields2">
-<div class="field wide"><label>Referencia 1 — Nombre</label><input name="Referencia 1 nombre"></div>
-<div class="field"><label>Domicilio</label><input name="Referencia 1 domicilio"></div>
-<div class="field"><label>Teléfono</label><input type="tel" name="Referencia 1 teléfono"></div>
-<div class="field wide"><label>Referencia 2 — Nombre</label><input name="Referencia 2 nombre"></div>
-<div class="field"><label>Domicilio</label><input name="Referencia 2 domicilio"></div>
-<div class="field"><label>Teléfono</label><input type="tel" name="Referencia 2 teléfono"></div>
-<div class="field wide"><label>Referencia 3 — Nombre</label><input name="Referencia 3 nombre"></div>
-<div class="field"><label>Domicilio</label><input name="Referencia 3 domicilio"></div>
-<div class="field"><label>Teléfono</label><input type="tel" name="Referencia 3 teléfono"></div>
-</div>
-<h3>Ingresos</h3>
-<div class="fields2">
-<div class="field"><label>Ingreso bruto al mes</label><input name="Ingreso bruto al mes" inputmode="decimal"></div>
-<div class="field"><label>Ingreso neto al mes</label><input name="Ingreso neto al mes" inputmode="decimal"></div>
-</div>
-<h3>Observaciones</h3>
-<div class="field"><label>Observaciones adicionales</label><textarea name="Observaciones" rows="4"></textarea></div>
-<div class="panel-actions">
-<button type="button" class="btn" id="printAdmission">Guardar / imprimir PDF</button>
-<button type="reset" class="btn secondary">Limpiar formulario</button>
-</div>
-<p class="notice">Privacidad: este formulario no tiene conexión con una base de datos. No compartas documentos con datos personales por canales públicos. Para recibir solicitudes digitales de forma segura necesitaremos un servicio protegido y un aviso de privacidad.</p>
-</form>
-</section>
-<section class="section">
-<small>Tu Enlace Hipotecario</small>
-<h2>Tu patrimonio comienza con una buena decisión.</h2>
-<p>Te orientamos para identificar opciones de financiamiento y te acompañamos durante el proceso de tu crédito hipotecario.</p>
-</section>
-<section class="services" id="services">
-<h2>Soluciones hipotecarias</h2>
-<ul>
-<li>Créditos hipotecarios bancarios</li>
-<li>Infonavit y Cofinavit</li>
-<li>Fovissste</li>
-<li>Apoyo Infonavit</li>
-<li>Construcción</li>
-<li>Terreno y construcción</li>
-<li>Remodelación</li>
-<li>Sustitución y mejora de hipoteca</li>
-<li>Liquidez con garantía hipotecaria</li>
-<li>Terminación de obra en preventa</li>
-</ul>
-</section>
-<footer class="nexid-brand">
-<div class="nexid-lines"></div>
-<img src="powered-by-nexid.jpeg" alt="" class="nexid-watermark">
-<img src="powered-by-nexid.jpeg" alt="Powered by NexID" class="powered">
-<p class="created">Experiencia digital creada con NexID</p>
-</footer>
-</main>
+<h3>Cónyuge (si aplica)</h3><div class="fields2">
+<div class="field wide"><label>Nombre completo</label><input name="Cónyuge nombre completo"/></div>
+<div class="field"><label>Fecha de nacimiento</label><input name="Cónyuge fecha de nacimiento" type="date"/></div><div class="field"><label>RFC</label><input name="Cónyuge RFC"/></div>
+<div class="field"><label>CURP</label><input name="Cónyuge CURP"/></div><div class="field"><label>Lugar de nacimiento</label><input name="Cónyuge lugar de nacimiento"/></div>
+<div class="field wide"><label>Ocupación</label><input name="Cónyuge ocupación"/></div></div>
+<h3>Domicilio</h3><div class="fields2">
+<div class="field wide"><label>Calle</label><input name="Calle"/></div><div class="field"><label>Número</label><input name="Número"/></div><div class="field"><label>Código postal</label><input name="Código postal"/></div>
+<div class="field"><label>Antigüedad en domicilio</label><input name="Antigüedad en domicilio"/></div><div class="field"><label>Colonia</label><input name="Colonia"/></div>
+<div class="field wide"><label>Población</label><input name="Población"/></div><div class="field"><label>Celular</label><input name="Celular" type="tel"/></div><div class="field"><label>Correo</label><input name="Correo" type="email"/></div></div>
+<h3>Datos laborales</h3><div class="fields2">
+<div class="field"><label>Empresa</label><input name="Empresa"/></div><div class="field"><label>Giro</label><input name="Giro"/></div>
+<div class="field"><label>Teléfono</label><input name="Teléfono laboral" type="tel"/></div><div class="field"><label>Domicilio</label><input name="Domicilio laboral"/></div>
+<div class="field"><label>Ingreso</label><input inputmode="decimal" name="Ingreso laboral"/></div><div class="field"><label>Departamento</label><input name="Departamento"/></div>
+<div class="field wide"><label>Puesto</label><input name="Puesto"/></div><div class="field wide"><label>Descripción de funciones</label><textarea name="Descripción de funciones"></textarea></div></div>
+<h3>Referencias personales</h3><p class="notice">Proporciona estos datos únicamente con conocimiento de las personas referidas.</p>
+<div class="fields2"><div class="field wide"><label>Referencia 1 — Nombre</label><input name="Referencia 1 nombre"/></div><div class="field"><label>Domicilio</label><input name="Referencia 1 domicilio"/></div><div class="field"><label>Teléfono</label><input name="Referencia 1 teléfono" type="tel"/></div>
+<div class="field wide"><label>Referencia 2 — Nombre</label><input name="Referencia 2 nombre"/></div><div class="field"><label>Domicilio</label><input name="Referencia 2 domicilio"/></div><div class="field"><label>Teléfono</label><input name="Referencia 2 teléfono" type="tel"/></div>
+<div class="field wide"><label>Referencia 3 — Nombre</label><input name="Referencia 3 nombre"/></div><div class="field"><label>Domicilio</label><input name="Referencia 3 domicilio"/></div><div class="field"><label>Teléfono</label><input name="Referencia 3 teléfono" type="tel"/></div></div>
+<h3>Ingresos</h3><div class="fields2"><div class="field"><label>Ingreso bruto al mes</label><input inputmode="decimal" name="Ingreso bruto al mes"/></div><div class="field"><label>Ingreso neto al mes</label><input inputmode="decimal" name="Ingreso neto al mes"/></div></div>
+<h3>Observaciones</h3><div class="field"><label>Observaciones adicionales</label><textarea name="Observaciones" rows="4"></textarea></div>
+<div class="panel-actions"><button class="btn" id="printAdmission" type="button">Guardar / imprimir PDF</button><button class="btn secondary" type="reset">Limpiar formulario</button></div>
+<p class="notice">Privacidad: este formulario no tiene conexión con una base de datos. No compartas capturas ni documentos con datos personales por canales públicos. Para recibir solicitudes digitales de forma segura necesitaremos habilitar un servicio protegido y un aviso de privacidad.</p>
+</form></section>
+<section class="visuals"><article><img alt="Ilustración de seguridad patrimonial" loading="lazy" src="patrimonio.webp"/><div><h2>Seguridad patrimonial</h2><p>Conoce las opciones de financiamiento para tu patrimonio.</p></div></article><article><img alt="Ilustración de asesoría financiera" loading="lazy" src="asesoria.webp"/><div><h2>Asesoría hipotecaria</h2><p>Te acompañamos para identificar alternativas de crédito.</p></div></article></section><section class="section"><small>Tu Enlace Hipotecario</small><h2>Tu patrimonio comienza con una buena decisión.</h2><p>Te orientamos para identificar opciones de financiamiento y te acompañamos durante el proceso de tu crédito hipotecario.</p></section>
+<section class="services" id="services"><h2>Soluciones hipotecarias</h2><ul><li>Créditos hipotecarios bancarios</li><li>Infonavit y Cofinavit</li><li>Fovissste</li><li>Apoyo Infonavit</li><li>Construcción</li><li>Terreno y construcción</li><li>Remodelación</li><li>Sustitución y mejora de hipoteca</li><li>Liquidez con garantía hipotecaria</li><li>Terminación de obra en preventa</li></ul></section>
+<section class="share no-print"><button class="btn" id="shareProfile">Compartir perfil</button> <button class="btn secondary" id="copyProfile">Copiar enlace</button></section><footer class="nexid-brand"><div class="nexid-lines"></div><img alt="" class="nexid-watermark" src="powered-by-nexid.jpeg"/><a href="https://nexidbusiness-commits.github.io/nexid/"><img alt="Powered by NexID" class="powered" src="powered-by-nexid.jpeg"/></a><p class="created">Experiencia digital creada con NexID</p><a class="create-nexid" href="https://nexidbusiness-commits.github.io/nexid/">CREA TU NEXID</a></footer>
+<section aria-hidden="true" id="printSheet"></section></main>
 <script>
 const panels=document.querySelectorAll('.panel');
 document.querySelectorAll('[data-panel]').forEach(button=>{
@@ -248,14 +93,10 @@ document.querySelectorAll('[data-panel]').forEach(button=>{
   const shouldOpen=!panel.classList.contains('open');
   panels.forEach(p=>p.classList.remove('open'));
   document.querySelectorAll('[data-panel]').forEach(b=>b.setAttribute('aria-expanded','false'));
-  if(shouldOpen){
-   panel.classList.add('open');
-   button.setAttribute('aria-expanded','true');
-   panel.scrollIntoView({behavior:'smooth',block:'start'});
-  }
+  if(shouldOpen){panel.classList.add('open');button.setAttribute('aria-expanded','true');panel.scrollIntoView({behavior:'smooth',block:'start'});}
  });
 });
-document.getElementById('printAdmission').addEventListener('click',()=>window.print());
+const form=document.getElementById('admissionForm'),civil=document.getElementById('civil'),regimen=document.getElementById('regimen');function syncRegimen(){const active=civil.value==='Casado(a)';document.getElementById('regimenField').hidden=!active;regimen.disabled=!active;regimen.required=active;if(!active)regimen.value='';}civil.addEventListener('change',syncRegimen);form.addEventListener('reset',()=>setTimeout(syncRegimen,0));syncRegimen();function makePrint(){const sheet=document.getElementById('printSheet');sheet.replaceChildren();const head=document.createElement('header');head.className='print-head';head.innerHTML='<img src="logo-tuenlace-nuevo.webp" alt="Tu Enlace Hipotecario"><div><h1>Información para admisión</h1><span>Expediente hipotecario · '+new Date().toLocaleDateString('es-MX')+'</span></div>';sheet.append(head);let grid;for(const el of form.querySelectorAll('h3,.field')){if(el.tagName==='H3'){const group=document.createElement('section');group.className='print-group';const h=document.createElement('h2');h.textContent=el.textContent;grid=document.createElement('div');grid.className='print-grid';group.append(h,grid);sheet.append(group);continue;}const input=el.querySelector('input,select,textarea');if(!input||input.disabled||!grid)continue;const cell=document.createElement('div');cell.className='print-cell'+(el.classList.contains('wide')||input.tagName==='TEXTAREA'?' wide':'');const label=document.createElement('b');label.textContent=el.querySelector('label').textContent;const val=document.createElement('span');val.textContent=input.value||'—';cell.append(label,val);grid.append(cell);}const foot=document.createElement('div');foot.className='print-foot';foot.textContent='Tu Enlace Hipotecario · Documento confidencial · Información proporcionada por el solicitante.';sheet.append(foot);}window.addEventListener('beforeprint',makePrint);document.getElementById('printAdmission').addEventListener('click',()=>{if(form.reportValidity()){makePrint();window.print();}});const url='https://nexidbusiness-commits.github.io/tuenlace/';async function copyProfile(){try{await navigator.clipboard.writeText(url);alert('Enlace copiado');}catch(e){prompt('Copia el enlace:',url);}}document.getElementById('copyProfile').onclick=copyProfile;document.getElementById('shareProfile').onclick=async()=>{if(navigator.share){try{await navigator.share({title:'Tu Enlace Hipotecario',url});}catch(e){if(e.name!=='AbortError')copyProfile();}}else copyProfile();};
 </script>
 </body>
 </html>
